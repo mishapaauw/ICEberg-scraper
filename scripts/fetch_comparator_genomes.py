@@ -39,8 +39,8 @@ from add_assembly_accessions import DATASETS, api_json, species_taxid
 MANIFEST_COLUMNS = [
     "role", "accession", "species", "species_taxid", "focal_accession",
     "iceberg_ids", "assembly_level", "contiguity", "checkm_completeness",
-    "bioproject", "refseq_category", "admitted_by", "n_requested", "n_obtained",
-    "shortfall",
+    "bioproject", "refseq_category", "admitted_by", "completeness_waived",
+    "n_requested", "n_obtained", "shortfall",
 ]
 
 # API filter value -> the spelling used in the reports
@@ -128,15 +128,43 @@ def describe_accession(accession, cache_dir=None, delay=0.4):
     return describe(reports[0]) if reports else None
 
 
+def admit_pool(candidates, levels_ok, args, focal):
+    """Split candidates into those that qualify, with the completeness floor waived
+    only when *every* qualifying genome of the species falls below it.
+
+    A whole species failing the floor says more about CheckM's marker set for that
+    lineage than about the assemblies: all 113 Proteus cibarius genomes are
+    Complete Genome at 96-100% contiguity yet score about 86%. One genome passing
+    is enough to keep the floor in force.
+
+    Returns (pool, waived, number below the floor).
+    """
+    passing, low_only = [], []
+    for cand in candidates:
+        why = admitted_by(cand, levels_ok, args.min_contiguity, None)
+        if not why:
+            continue
+        cand = dict(cand, admitted_by=why)
+        (low_only if _below_completeness(cand, args.min_completeness) else passing).append(cand)
+    if not [c for c in passing if c["accession"] not in focal] and low_only:
+        for cand in low_only:
+            cand["completeness_waived"] = "yes"
+        return low_only, True, len(low_only)
+    return passing, False, len(low_only)
+
+
 def _below_completeness(cand, min_completeness):
     completeness = cand["checkm_completeness"]
     return completeness is not None and float(completeness) < min_completeness
 
 
 def admitted_by(cand, levels_ok, min_contiguity, min_completeness):
-    """Say why a candidate qualifies, or None if it does not."""
-    completeness = cand["checkm_completeness"]
-    if completeness is not None and float(completeness) < min_completeness:
+    """Say why a candidate qualifies on level or contiguity, or None if it does not.
+
+    A min_completeness of None skips the completeness check, which admit_pool
+    applies itself so it can waive the floor for a whole species.
+    """
+    if min_completeness is not None and _below_completeness(cand, min_completeness):
         return None
     if cand["assembly_level"] in levels_ok:
         return "level"
@@ -192,34 +220,22 @@ def build_manifest(species, args):
         reports = list_species_genomes(taxid, args.levels, args.cache_dir, args.delay,
                                        args.max_candidates)
         candidates = [describe(r) for r in reports]
-        admissible, low_completeness = [], 0
-        seen_total = len(candidates)
-        for cand in candidates:
-            why = admitted_by(cand, levels_ok, args.min_contiguity, args.min_completeness)
-            if why:
-                cand["admitted_by"] = why
-                admissible.append(cand)
-            elif _below_completeness(cand, args.min_completeness):
-                low_completeness += 1
+        admissible, waived, low_completeness = admit_pool(candidates, levels_ok, args, focal)
 
         # only widen the search when the preferred levels cannot fill the quota
         if len([c for c in admissible if c["accession"] not in focal]) < args.num_comparators:
             print("    too few at the requested levels; looking for contiguous drafts",
                   file=sys.stderr)
             seen = {c["accession"] for c in candidates}
-            extra = list_species_genomes(taxid, [], args.cache_dir, args.delay,
-                                         args.max_candidates)
-            for report in extra:
-                cand = describe(report)
-                if cand["accession"] in seen:
-                    continue
-                seen_total += 1
-                why = admitted_by(cand, levels_ok, args.min_contiguity, args.min_completeness)
-                if why:
-                    cand["admitted_by"] = why
-                    admissible.append(cand)
-                elif _below_completeness(cand, args.min_completeness):
-                    low_completeness += 1
+            candidates += [c for c in (describe(r) for r in
+                                       list_species_genomes(taxid, [], args.cache_dir,
+                                                            args.delay, args.max_candidates))
+                           if c["accession"] not in seen]
+            admissible, waived, low_completeness = admit_pool(candidates, levels_ok, args, focal)
+        seen_total = len(candidates)
+        if waived:
+            print(f"    every qualifying genome is below --min-completeness "
+                  f"{args.min_completeness:g}; using them anyway", file=sys.stderr)
 
         chosen = select_comparators(admissible, args.num_comparators, focal)
         obtained, requested = len(chosen), args.num_comparators
@@ -257,7 +273,9 @@ def build_manifest(species, args):
                 "checkm_completeness": cand["checkm_completeness"] or "",
                 "bioproject": cand["bioproject"],
                 "refseq_category": cand["refseq_category"],
-                "admitted_by": cand["admitted_by"], "n_requested": requested,
+                "admitted_by": cand["admitted_by"],
+                "completeness_waived": cand.get("completeness_waived", ""),
+                "n_requested": requested,
                 "n_obtained": obtained, "shortfall": short,
             })
     return rows, shortfalls
@@ -368,9 +386,7 @@ def main(argv=None):
         for name, taxid, got, want, seen, low in shortfalls:
             reason = f"{seen} candidate(s) found"
             if low:
-                # CheckM under-scores some lineages: every Proteus cibarius genome
-                # is complete yet scores ~86%, so a 95% floor rejects the lot
-                reason += (f", {low} rejected by --min-completeness "
+                reason += (f", {low} below --min-completeness "
                            f"{args.min_completeness:g}")
             print(f"    {name} (taxid {taxid}): {got}/{want} -- {reason}", file=sys.stderr)
 

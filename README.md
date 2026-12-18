@@ -120,7 +120,11 @@ total length. The two are deliberately an or, not an and: complete genomes of mu
 species score low on contiguity — *Burkholderia cenocepacia* `GCF_001718895.1` is 39.5%,
 spread over two chromosomes — so requiring contiguity would discard genuinely complete
 assemblies. Candidates below `--min-completeness` CheckM completeness (default 95) are
-dropped, keeping those with no score.
+dropped, keeping those with no score. The floor is waived for a species only when
+*every* qualifying genome falls below it, which happens where CheckM's marker set fits a
+lineage poorly: all 113 *Proteus terrae* (syn. *cibarius*) genomes are Complete Genome
+assemblies at 96–100% contiguity yet score about 86%. A single genome passing keeps the
+floor in force, and waived genomes are marked in the `completeness_waived` column.
 
 From the admitted pool, selection is deterministic — the same inputs always give the same
 manifest — and takes the species reference genome first, then one genome per BioProject in
