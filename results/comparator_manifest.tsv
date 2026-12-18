@@ -6,44 +6,15 @@ comparator	GCF_900119955.1	Helicobacter pylori	210	GCA_000021465.1		Complete Gen
 comparator	GCF_017821635.1	Helicobacter pylori	210	GCA_000021465.1		Complete Genome	1.0000	99.5	PRJNA715181		level		species			5	5	0
 comparator	GCF_016757595.1	Helicobacter pylori	210	GCA_000021465.1		Complete Genome	1.0000	99.38	PRJNA625094		level		species			5	5	0
 comparator	GCF_019974055.1	Helicobacter pylori	210	GCA_000021465.1		Complete Genome	1.0000	99.38	PRJDB11956		level		species			5	5	0
-focal	GCA_000014625.1	Pseudomonas aeruginosa	287	GCA_000014625.1	175;332;384	Complete Genome	1.0000	99.39	PRJNA386							5	5	0
-focal	GCA_000026645.1	Pseudomonas aeruginosa	287	GCA_000026645.1	52	Complete Genome	1.0000	99.82	PRJEA31101							5	5	0
-focal	GCA_000168335.1	Pseudomonas aeruginosa	287	GCA_000168335.1	179	Complete Genome	1.0000	99.39	PRJNA16851							5	5	0
+focal	GCA_000014625.1	Pseudomonas aeruginosa	287	GCA_000014625.1	175	Complete Genome	1.0000	99.39	PRJNA386							5	5	0
 focal	GCA_003665495.1	Pseudomonas aeruginosa	287	GCA_003665495.1	1996	Chromosome	0.0416	99.39	PRJNA475459							5	5	0
 focal	GCA_004102665.1	Pseudomonas aeruginosa	287	GCA_004102665.1	1744	Complete Genome	1.0000	99.82	PRJNA489238							5	5	0
 focal	GCA_016134915.1	Pseudomonas aeruginosa	287	GCA_016134915.1	2002	Complete Genome	1.0000	98.12	PRJNA638052							5	5	0
-comparator	GCF_000006765.1	Pseudomonas aeruginosa	287	GCA_000014625.1;GCA_000026645.1;GCA_000168335.1;GCA_003665495.1;GCA_004102665.1;GCA_016134915.1		Complete Genome	1.0000	99.61	PRJNA331	reference genome	level		species			5	5	0
-comparator	GCF_001045685.1	Pseudomonas aeruginosa	287	GCA_000014625.1;GCA_000026645.1;GCA_000168335.1;GCA_003665495.1;GCA_004102665.1;GCA_016134915.1		Complete Genome	1.0000	99.82	PRJNA285827		level		species			5	5	0
-comparator	GCF_009676765.1	Pseudomonas aeruginosa	287	GCA_000014625.1;GCA_000026645.1;GCA_000168335.1;GCA_003665495.1;GCA_004102665.1;GCA_016134915.1		Complete Genome	1.0000	99.82	PRJNA589136		level		species			5	5	0
-comparator	GCF_009676785.1	Pseudomonas aeruginosa	287	GCA_000014625.1;GCA_000026645.1;GCA_000168335.1;GCA_003665495.1;GCA_004102665.1;GCA_016134915.1		Complete Genome	1.0000	99.79	PRJNA589137		level		species			5	5	0
-comparator	GCF_016864415.1	Pseudomonas aeruginosa	287	GCA_000014625.1;GCA_000026645.1;GCA_000168335.1;GCA_003665495.1;GCA_004102665.1;GCA_016134915.1		Complete Genome	1.0000	99.77	PRJNA328898		level		species			5	5	0
-focal	GCA_003008495.1	Pseudomonas stutzeri	316	GCA_003008495.1	1580	Complete Genome	1.0000	99.44	PRJNA437196							5	5	0
-comparator	GCF_019704535.1	Stutzerimonas stutzeri	316	GCA_003008495.1		Complete Genome	1.0000	99.56	PRJDB11796	reference genome	level		species			5	5	0
-comparator	GCF_015291885.1	Stutzerimonas stutzeri	316	GCA_003008495.1		Complete Genome	1.0000	99.81	PRJNA522963		level		species			5	5	0
-comparator	GCF_016028655.1	Stutzerimonas stutzeri	316	GCA_003008495.1		Complete Genome	1.0000	99.81	PRJNA231221		level		species			5	5	0
-comparator	GCF_019203165.1	Stutzerimonas stutzeri	316	GCA_003008495.1		Complete Genome	1.0000	99.81	PRJNA741826		level		species			5	5	0
-comparator	GCF_038500045.1	Stutzerimonas stutzeri	316	GCA_003008495.1		Complete Genome	1.0000	99.81	PRJNA1101843		level		species			5	5	0
-focal	GCA_000012245.1	Pseudomonas syringae	317	GCA_000012245.1	1812	Complete Genome	1.0000	99.65	PRJNA323							5	5	0
-focal	GCA_000344355.2	Pseudomonas syringae	317	GCA_000344355.2	1827;1839	Complete Genome	0.9888	98.22	PRJNA74965							5	5	0
-focal	GCA_000344475.3	Pseudomonas syringae	317	GCA_000344475.3	1831;1833;1834;1835	Complete Genome	0.9892	98.24	PRJNA76165							5	5	0
-focal	GCA_000452445.3	Pseudomonas syringae	317	GCA_000452445.3	1822	Complete Genome	0.9741	99.41	PRJNA211606							5	5	0
-focal	GCA_000452565.3	Pseudomonas syringae	317	GCA_000452565.3	1832	Complete Genome	1.0000	99.53	PRJNA211415							5	5	0
-focal	GCA_000452705.3	Pseudomonas syringae	317	GCA_000452705.3	1823	Complete Genome	0.9908	98.35	PRJNA211401							5	5	0
-focal	GCA_000648735.3	Pseudomonas syringae	317	GCA_000648735.3	1825;1837	Complete Genome	0.9888	98.22	PRJNA71845							5	5	0
-focal	GCA_000988395.1	Pseudomonas syringae	317	GCA_000988395.1	1821	Complete Genome	0.9912	99.03	PRJNA198196							5	5	0
-focal	GCA_001913215.1	Pseudomonas syringae	317	GCA_001913215.1	1829;1836;1841;1842	Complete Genome	0.9887	98.22	PRJNA339321							5	5	0
-focal	GCA_001913235.1	Pseudomonas syringae	317	GCA_001913235.1	1817;1826;1838	Complete Genome	0.9805	98.22	PRJNA339322							5	5	0
-focal	GCA_002024285.1	Pseudomonas syringae	317	GCA_002024285.1	1815;1828;1840	Complete Genome	0.9888	98.22	PRJNA374400							5	5	0
-focal	GCA_002024305.1	Pseudomonas syringae	317	GCA_002024305.1	1814;1816;1824	Complete Genome	0.9888	98.22	PRJNA374400							5	5	0
-focal	GCA_002763655.1	Pseudomonas syringae	317	GCA_002763655.1	1813;1843	Complete Genome	0.9796	98.67	PRJNA416853							5	5	0
-focal	GCA_003665415.1	Pseudomonas syringae	317	GCA_003665415.1	1818;1830	Complete Genome	0.9882	98.62	PRJNA495613							5	5	0
-focal	GCA_900235815.1	Pseudomonas syringae	317	GCA_900235815.1	1820	Complete Genome	0.9427	99.52	PRJEB23287							5	5	0
-focal	GCA_900235885.1	Pseudomonas syringae	317	GCA_900235885.1	1819	Complete Genome	0.9500	96.06	PRJEB23287							5	5	0
-comparator	GCF_018394375.1	Pseudomonas syringae	317	GCA_000012245.1;GCA_000344355.2;GCA_000344475.3;GCA_000452445.3;GCA_000452565.3;GCA_000452705.3;GCA_000648735.3;GCA_000988395.1;GCA_001913215.1;GCA_001913235.1;GCA_002024285.1;GCA_002024305.1;GCA_002763655.1;GCA_003665415.1;GCA_900235815.1;GCA_900235885.1		Complete Genome	0.9931	99.73	PRJNA728054	reference genome	level		species			5	5	0
-comparator	GCF_056155825.1	Pseudomonas syringae	317	GCA_000012245.1;GCA_000344355.2;GCA_000344475.3;GCA_000452445.3;GCA_000452565.3;GCA_000452705.3;GCA_000648735.3;GCA_000988395.1;GCA_001913215.1;GCA_001913235.1;GCA_002024285.1;GCA_002024305.1;GCA_002763655.1;GCA_003665415.1;GCA_900235815.1;GCA_900235885.1		Complete Genome	1.0000	99.73	PRJNA1321359		level		species			5	5	0
-comparator	GCF_000452585.2	Pseudomonas syringae	317	GCA_000012245.1;GCA_000344355.2;GCA_000344475.3;GCA_000452445.3;GCA_000452565.3;GCA_000452705.3;GCA_000648735.3;GCA_000988395.1;GCA_001913215.1;GCA_001913235.1;GCA_002024285.1;GCA_002024305.1;GCA_002763655.1;GCA_003665415.1;GCA_900235815.1;GCA_900235885.1		Complete Genome	1.0000	99.7	PRJNA211412		level		species			5	5	0
-comparator	GCF_015680915.2	Pseudomonas syringae	317	GCA_000012245.1;GCA_000344355.2;GCA_000344475.3;GCA_000452445.3;GCA_000452565.3;GCA_000452705.3;GCA_000648735.3;GCA_000988395.1;GCA_001913215.1;GCA_001913235.1;GCA_002024285.1;GCA_002024305.1;GCA_002763655.1;GCA_003665415.1;GCA_900235815.1;GCA_900235885.1		Complete Genome	1.0000	99.7	PRJNA167409		level		species			5	5	0
-comparator	GCF_018388525.1	Pseudomonas syringae	317	GCA_000012245.1;GCA_000344355.2;GCA_000344475.3;GCA_000452445.3;GCA_000452565.3;GCA_000452705.3;GCA_000648735.3;GCA_000988395.1;GCA_001913215.1;GCA_001913235.1;GCA_002024285.1;GCA_002024305.1;GCA_002763655.1;GCA_003665415.1;GCA_900235815.1;GCA_900235885.1		Complete Genome	1.0000	99.7	PRJNA728054		level		species			5	5	0
+comparator	GCF_000006765.1	Pseudomonas aeruginosa	287	GCA_000014625.1;GCA_003665495.1;GCA_004102665.1;GCA_016134915.1		Complete Genome	1.0000	99.61	PRJNA331	reference genome	level		species			5	5	0
+comparator	GCF_001045685.1	Pseudomonas aeruginosa	287	GCA_000014625.1;GCA_003665495.1;GCA_004102665.1;GCA_016134915.1		Complete Genome	1.0000	99.82	PRJNA285827		level		species			5	5	0
+comparator	GCF_009676765.1	Pseudomonas aeruginosa	287	GCA_000014625.1;GCA_003665495.1;GCA_004102665.1;GCA_016134915.1		Complete Genome	1.0000	99.82	PRJNA589136		level		species			5	5	0
+comparator	GCF_009676785.1	Pseudomonas aeruginosa	287	GCA_000014625.1;GCA_003665495.1;GCA_004102665.1;GCA_016134915.1		Complete Genome	1.0000	99.79	PRJNA589137		level		species			5	5	0
+comparator	GCF_016864415.1	Pseudomonas aeruginosa	287	GCA_000014625.1;GCA_003665495.1;GCA_004102665.1;GCA_016134915.1		Complete Genome	1.0000	99.77	PRJNA328898		level		species			5	5	0
 focal	GCA_001676765.1	Mesorhizobium loti	381	GCA_001676765.1	1098;1103;1108	Complete Genome	0.9366	99.5	PRJNA325064							5	2	3
 comparator	GCF_013170845.1	Mesorhizobium loti	381	GCA_001676765.1		Complete Genome	1.0000	98.89	PRJNA496338		level		species			5	2	3
 comparator	GCF_013170705.1	Mesorhizobium loti	381	GCA_001676765.1		Complete Genome	1.0000	96.77	PRJNA496338		level		species			5	2	3
@@ -252,12 +223,6 @@ comparator	GCF_000014705.1	Shewanella frigidimarina	351745	GCA_000015185.1		Comp
 comparator	GCF_000018025.1	Shewanella sediminis	351745	GCA_000015185.1		Complete Genome	1.0000	99.84	PRJNA18789	reference genome	level		genus	Shewanella	53	5	5	0
 comparator	GCF_000018285.1	Shewanella pealeana	351745	GCA_000015185.1		Complete Genome	1.0000	99.84	PRJNA17415	reference genome	level		genus	Shewanella	53	5	5	0
 comparator	GCF_000019185.1	Shewanella halifaxensis	351745	GCA_000015185.1		Complete Genome	1.0000	99.84	PRJNA20241	reference genome	level		genus	Shewanella	53	5	5	0
-focal	GCA_000012265.1	Pseudomonas fluorescens	380021	GCA_000012265.1	235	Complete Genome	1.0000	99.68	PRJNA327							5	5	0
-comparator	GCF_900560965.1	Pseudomonas protegens	380021	GCA_000012265.1		Complete Genome	1.0000	99.28	PRJEB28440	reference genome	level		species			5	5	0
-comparator	GCF_002006545.1	Pseudomonas protegens	380021	GCA_000012265.1		Complete Genome	1.0000	99.68	PRJNA301182		level		species			5	5	0
-comparator	GCF_002208745.2	Pseudomonas protegens	380021	GCA_000012265.1		Complete Genome	1.0000	99.68	PRJNA231221		level		species			5	5	0
-comparator	GCF_008330565.1	Pseudomonas protegens	380021	GCA_000012265.1		Complete Genome	1.0000	99.68	PRJNA401090		level		species			5	5	0
-comparator	GCF_009745915.1	Pseudomonas protegens	380021	GCA_000012265.1		Complete Genome	1.0000	99.68	PRJNA557545		level		species			5	5	0
 focal	GCA_900634615.1	Thiomonas sp.	554131	GCA_900634615.1	1575	Chromosome	0.1824	97.92	PRJEB29999							5	3	2
 comparator	GCF_002028405.1	Thiomonas intermedia	554131	GCA_900634615.1		Complete Genome	0.9873	95.23	PRJNA359731	reference genome	level		genus	Thiomonas	4	5	3	2
 comparator	GCF_000253115.1	Thiomonas arsenitoxydans	554131	GCA_900634615.1		Chromosome	0.9394	99.59	PRJEA50687	reference genome	level		genus	Thiomonas	4	5	3	2
@@ -298,9 +263,3 @@ comparator	GCF_002208925.2	Chryseobacterium indologenes	2713414	GCA_011058315.1	
 comparator	GCF_003812705.1	Chryseobacterium arthrosphaerae	2713414	GCA_011058315.1		Complete Genome	1.0000	99.64	PRJNA231221		level		genus	Chryseobacterium	43	5	5	0
 comparator	GCF_003815715.1	Chryseobacterium sp.	2713414	GCA_011058315.1		Complete Genome	1.0000	99.64	PRJNA498534		level		genus	Chryseobacterium	43	5	5	0
 comparator	GCF_003815755.1	Chryseobacterium lactis	2713414	GCA_011058315.1		Complete Genome	1.0000	99.64	PRJNA498534		level		genus	Chryseobacterium	43	5	5	0
-focal	GCA_000017205.1	Pseudomonas aeruginosa	2994495	GCA_000017205.1	201	Complete Genome	1.0000	99.63	PRJNA16720							5	5	0
-comparator	GCF_003025345.2	Pseudomonas paraeruginosa	2994495	GCA_000017205.1		Complete Genome	0.9924	99.01	PRJNA381281	reference genome	level		species			5	5	0
-comparator	GCF_025908315.1	Pseudomonas paraeruginosa	2994495	GCA_000017205.1		Complete Genome	1.0000	98.59	PRJNA884324		level		species			5	5	0
-comparator	GCF_006971785.1	Pseudomonas paraeruginosa	2994495	GCA_000017205.1		Complete Genome	0.9724	99.63	PRJNA397126		level		species			5	5	0
-comparator	GCF_002968755.1	Pseudomonas paraeruginosa	2994495	GCA_000017205.1		Complete Genome	0.9088	99.95	PRJNA316321		level		species			5	5	0
-comparator	GCF_003073695.1	Pseudomonas paraeruginosa	2994495	GCA_000017205.1		Complete Genome	0.9088	98.7	PRJNA316321		level		species			5	5	0
