@@ -147,9 +147,15 @@ gain or loss, whereas across species it may reflect nothing more than divergence
 Any remaining shortfall is downloaded as-is and reported per species with its cause, so
 "no other genomes exist" is distinguishable from "candidates failed a filter".
 
-The run writes `results/comparator_manifest.tsv`, recording for every genome its role (focal
-or comparator), species, assembly level, contiguity, CheckM completeness, BioProject,
-`admitted_by` (level or contiguity) and the shortfall for its species. The manifest is
+The run writes two tables. `results/comparator_manifest.tsv` has one row per genome,
+recording its role (focal or comparator), species, assembly level, contiguity, CheckM
+completeness, BioProject, `admitted_by` (level or contiguity), `rank_used` (species or
+genus) and the shortfall for its species. Alongside it,
+`results/comparator_manifest_summary.tsv` collapses that to **one row per focal genome** —
+how many comparators it ended up with, how many came from the species and how many from the
+genus, how many BioProjects they span, the comparator species and accessions, and a `notes`
+column flagging waived floors, genus fallback and broad genera. Read the summary first and
+drop into the manifest for detail. The manifest is
 committed, while `genomes/` is git-ignored: the sequences are large, hosted by NCBI, and can
 be re-fetched from the manifest. Re-running skips genomes already on disk, so an interrupted
 download resumes.

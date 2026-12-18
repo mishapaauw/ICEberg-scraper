@@ -356,6 +356,65 @@ def build_manifest(species, args):
     return rows, shortfalls
 
 
+def summarise(rows, args):
+    """Collapse the manifest to one row per focal genome.
+
+    The manifest has a row per genome, which makes a single focal genome's set of
+    comparators hard to see at a glance. Comparators are chosen per species, so
+    focal genomes sharing a species share their comparator set.
+    """
+    groups = collections.defaultdict(lambda: {"focal": [], "comparators": []})
+    for row in rows:
+        key = "focal" if row["role"] == "focal" else "comparators"
+        groups[row["species_taxid"]][key].append(row)
+
+    summary = []
+    for taxid, group in groups.items():
+        comparators = group["comparators"]
+        by_rank = collections.Counter(c["rank_used"] for c in comparators)
+        genus_rows = [c for c in comparators if c["rank_used"] == "genus"]
+        notes = []
+        if any(c["completeness_waived"] for c in comparators):
+            notes.append("CheckM floor waived (whole species below it)")
+        if genus_rows:
+            count = genus_rows[0]["genus_species_count"]
+            notes.append(f"genus fallback: {genus_rows[0]['genus']} ({count} species)")
+            if count and int(count) > args.max_genus_species:
+                notes.append("BROAD genus: comparators may be distant")
+        for focal in group["focal"]:
+            if not comparators:
+                notes_row = notes + ["no comparators found"]
+            else:
+                notes_row = notes
+            summary.append({
+                "focal_accession": focal["accession"],
+                "species": focal["species"],
+                "species_taxid": taxid,
+                "n_elements": len(focal["iceberg_ids"].split(";")) if focal["iceberg_ids"] else 0,
+                "iceberg_ids": focal["iceberg_ids"],
+                "focal_assembly_level": focal["assembly_level"],
+                "focal_contiguity": focal["contiguity"],
+                "n_comparators": len(comparators),
+                "n_requested": focal["n_requested"],
+                "shortfall": focal["shortfall"],
+                "n_species_rank": by_rank.get("species", 0),
+                "n_genus_rank": by_rank.get("genus", 0),
+                "n_bioprojects": len({c["bioproject"] for c in comparators if c["bioproject"]}),
+                "comparator_species": ";".join(sorted({c["species"] for c in comparators})),
+                "comparator_accessions": ";".join(c["accession"] for c in comparators),
+                "notes": "; ".join(notes_row),
+            })
+    return sorted(summary, key=lambda r: (r["species"], r["focal_accession"]))
+
+
+SUMMARY_COLUMNS = [
+    "focal_accession", "species", "species_taxid", "n_elements", "iceberg_ids",
+    "focal_assembly_level", "focal_contiguity", "n_comparators", "n_requested",
+    "shortfall", "n_species_rank", "n_genus_rank", "n_bioprojects",
+    "comparator_species", "comparator_accessions", "notes",
+]
+
+
 def _fmt(value):
     return f"{value:.4f}" if isinstance(value, float) else ""
 
@@ -433,6 +492,9 @@ def main(argv=None):
     p.add_argument("--outdir", default="genomes", help="download folder (default: genomes)")
     p.add_argument("--manifest", default="results/comparator_manifest.tsv",
                    help="where to write the manifest (default: results/comparator_manifest.tsv)")
+    p.add_argument("--summary", default=None,
+                   help="where to write the per-focal-genome summary "
+                        "(default: alongside the manifest as *_summary.tsv)")
     p.add_argument("--manifest-only", action="store_true",
                    help="choose genomes and write the manifest, but download nothing")
     p.add_argument("--max-candidates", type=int, default=500,
@@ -459,9 +521,18 @@ def main(argv=None):
                                 extrasaction="ignore")
         writer.writeheader()
         writer.writerows(rows)
+    summary_path = args.summary or (
+        args.manifest.rsplit(".", 1)[0] + "_summary." + args.manifest.rsplit(".", 1)[-1])
+    with open(summary_path, "w", newline="", encoding="utf-8") as fh:
+        writer = csv.DictWriter(fh, fieldnames=SUMMARY_COLUMNS, delimiter="\t",
+                                extrasaction="ignore")
+        writer.writeheader()
+        writer.writerows(summarise(rows, args))
+
     counts = collections.Counter(r["role"] for r in rows)
     print(f"\nManifest: {args.manifest} "
           f"({counts['focal']} focal, {counts['comparator']} comparators)", file=sys.stderr)
+    print(f"Summary:  {summary_path} (one row per focal genome)", file=sys.stderr)
     if shortfalls:
         print(f"{len(shortfalls)} species returned fewer than {args.num_comparators} "
               "comparators:", file=sys.stderr)
