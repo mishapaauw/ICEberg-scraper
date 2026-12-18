@@ -72,7 +72,11 @@ def read_focal_entries(paths):
                     continue
                 entry = species.setdefault(
                     taxid, {"species": "", "focal": collections.defaultdict(list)})
-                entry["focal"][accession].append(row.get("iceberg_id", ""))
+                # an element can appear in more than one input table (a Pseudomonas
+                # ICE is also in the experimental set), so do not list it twice
+                ice_id = row.get("iceberg_id", "")
+                if ice_id not in entry["focal"][accession]:
+                    entry["focal"][accession].append(ice_id)
                 if not entry["species"]:
                     entry["species"] = " ".join((row.get("organism") or "").split()[:2])
     return species, skipped

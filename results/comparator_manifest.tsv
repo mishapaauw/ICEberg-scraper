@@ -6,11 +6,11 @@ comparator	GCF_900119955.1	Helicobacter pylori	210	GCA_000021465.1		Complete Gen
 comparator	GCF_017821635.1	Helicobacter pylori	210	GCA_000021465.1		Complete Genome	1.0000	99.5	PRJNA715181		level		species			5	5	0
 comparator	GCF_016757595.1	Helicobacter pylori	210	GCA_000021465.1		Complete Genome	1.0000	99.38	PRJNA625094		level		species			5	5	0
 comparator	GCF_019974055.1	Helicobacter pylori	210	GCA_000021465.1		Complete Genome	1.0000	99.38	PRJDB11956		level		species			5	5	0
-focal	GCA_000014625.1	Pseudomonas aeruginosa	287	GCA_000014625.1	175;175;332;384	Complete Genome	1.0000	99.39	PRJNA386							5	5	0
+focal	GCA_000014625.1	Pseudomonas aeruginosa	287	GCA_000014625.1	175;332;384	Complete Genome	1.0000	99.39	PRJNA386							5	5	0
 focal	GCA_000026645.1	Pseudomonas aeruginosa	287	GCA_000026645.1	52	Complete Genome	1.0000	99.82	PRJEA31101							5	5	0
 focal	GCA_000168335.1	Pseudomonas aeruginosa	287	GCA_000168335.1	179	Complete Genome	1.0000	99.39	PRJNA16851							5	5	0
 focal	GCA_003665495.1	Pseudomonas aeruginosa	287	GCA_003665495.1	1996	Chromosome	0.0416	99.39	PRJNA475459							5	5	0
-focal	GCA_004102665.1	Pseudomonas aeruginosa	287	GCA_004102665.1	1744;1744	Complete Genome	1.0000	99.82	PRJNA489238							5	5	0
+focal	GCA_004102665.1	Pseudomonas aeruginosa	287	GCA_004102665.1	1744	Complete Genome	1.0000	99.82	PRJNA489238							5	5	0
 focal	GCA_016134915.1	Pseudomonas aeruginosa	287	GCA_016134915.1	2002	Complete Genome	1.0000	98.12	PRJNA638052							5	5	0
 comparator	GCF_000006765.1	Pseudomonas aeruginosa	287	GCA_000014625.1;GCA_000026645.1;GCA_000168335.1;GCA_003665495.1;GCA_004102665.1;GCA_016134915.1		Complete Genome	1.0000	99.61	PRJNA331	reference genome	level		species			5	5	0
 comparator	GCF_001045685.1	Pseudomonas aeruginosa	287	GCA_000014625.1;GCA_000026645.1;GCA_000168335.1;GCA_003665495.1;GCA_004102665.1;GCA_016134915.1		Complete Genome	1.0000	99.82	PRJNA285827		level		species			5	5	0

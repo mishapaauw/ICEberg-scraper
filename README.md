@@ -4,6 +4,10 @@
 
 The general table shows one row per ICE/IME, with additional details available upon clicking on an element name. For particular use cases, it is beneficial to have those details available as additional columns in the same row as the main table. This repository contains scripts to scrape the ICEberg database.
 
+If you are using these tables as benchmark data, read [DATA_NOTES.md](DATA_NOTES.md) first:
+it covers which entries are usable ground truth, how to locate an element in its genome FASTA,
+and why the comparator genomes are not negatives.
+
 ## Usage
 
 Requires Python with [BeautifulSoup](https://www.crummy.com/software/BeautifulSoup/); everything else is from the standard library.
