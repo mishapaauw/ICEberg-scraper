@@ -1,0 +1,10 @@
+# downloaded ICEberg detail pages and NCBI responses
+cache/
+ncbi_cache/
+
+# macOS
+.DS_Store
+
+# Python
+__pycache__/
+*.pyc
