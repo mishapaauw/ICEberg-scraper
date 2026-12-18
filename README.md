@@ -65,7 +65,7 @@ for TYPE in ICE IME; do
 done
 ```
 
-This yields 388 ICEs and 37 IMEs. All 425 detail pages parsed without error, but only a minority can be traced to a genome assembly (see the appendix):
+This yields 388 ICEs and 37 IMEs, of which only a minority can be traced to a genome assembly:
 
 | | ICE | IME |
 | --- | --- | --- |
@@ -74,7 +74,7 @@ This yields 388 ICEs and 37 IMEs. All 425 detail pages parsed without error, but
 | With an assembly accession | 72 (18.6%) | 3 (8.1%) |
 | …of complete-genome level | 62 | 2 |
 
-The remaining ICEs are mostly `standalone_record` (157, 40.5%), `no_sequence` (93, 24.0%) and `small_record` (62, 16.0%). This is expected for this subset: experimentally validated elements are the classically studied ones, which were characterised and deposited individually, often well before their host strains were sequenced. Computationally predicted entries do much better, since those were found by scanning assembled genomes — of the 72 *Pseudomonas* ICEs, for instance, 41 resolve to a complete genome.
+Most of the rest are `standalone_record` (157), `no_sequence` (93) or `small_record` (62) — expected here, since experimentally validated elements were usually characterised and deposited individually, before their host strains were sequenced. Computationally predicted entries, found by scanning assembled genomes, do much better: 41 of the 72 *Pseudomonas* ICEs resolve to a complete genome.
 
 ## Appendix: adding NCBI genome assembly accession number
 
@@ -87,9 +87,7 @@ python scripts/add_assembly_accessions.py results/ICE_experimental_all.tsv \
 
 By default only `assembled_replicon` rows are looked up, since the other categories have no host genome to find; pass `--contexts all` to try every row anyway. Use `--cache-dir` to make reruns free, and `--delay` (default 0.4 s) to stay within NCBI's limit of three requests per second.
 
-Added columns: `assembly_gca` and `assembly_gcf` (both are always reported, whichever the input accession belongs to), `assembly_level`, `assembly_length`, `replicon_type` (chromosome or plasmid), `replicon_name`, `record_length`, and `assembly_error` for rows that could not be resolved.
-
-`record_length` is worth checking: comparing it with `coord_end` confirms the element really does sit inside a larger record. Lookups go through the [NCBI Datasets](https://www.ncbi.nlm.nih.gov/datasets/) API, falling back to E-utilities, which links some records that Datasets misses. A handful of entries cannot be resolved at all, usually because the accession ICEberg lists no longer exists at NCBI.
+Added columns: `assembly_gca` and `assembly_gcf` (both are reported, whichever the input accession belongs to), `assembly_level`, `assembly_length`, `replicon_type` (chromosome or plasmid), `replicon_name`, `record_length`, `tax_id`, `species_taxid`, and `assembly_error` for rows that could not be resolved. A few entries never resolve, usually because the accession ICEberg lists no longer exists at NCBI.
 
 ## Appendix: downloading focal and comparator genomes
 
@@ -109,56 +107,40 @@ python scripts/fetch_comparator_genomes.py results/ICE_experimental_all_assembli
     -n 5 --cache-dir ncbi_cache --outdir genomes
 ```
 
-Comparator sets are built once per **species**, not per element, since many elements share a
-host species. Elements are grouped by the `species_taxid` column, which matters because an
-assembly's own taxid is often strain-level: *P. aeruginosa* PAO1 is 208964, which by itself
-finds only 6 genomes, while its species taxid 287 finds over 1600.
+Comparator sets are built once per **species** (grouped by `species_taxid`), not per element,
+since many elements share a host species.
 
-A candidate genome is admitted if **either** its assembly level is Complete Genome or
-Chromosome, **or** its largest contig covers at least `--min-contiguity` (default 70%) of the
-total length. The two are deliberately an or, not an and: complete genomes of multi-replicon
-species score low on contiguity — *Burkholderia cenocepacia* `GCF_001718895.1` is 39.5%,
-spread over two chromosomes — so requiring contiguity would discard genuinely complete
-assemblies. Candidates below `--min-completeness` CheckM completeness (default 95) are
-dropped, keeping those with no score. The floor is waived for a species only when
-*every* qualifying genome falls below it, which happens where CheckM's marker set fits a
-lineage poorly: all 113 *Proteus terrae* (syn. *cibarius*) genomes are Complete Genome
-assemblies at 96–100% contiguity yet score about 86%. A single genome passing keeps the
-floor in force, and waived genomes are marked in the `completeness_waived` column.
+| Flag | Description |
+| --- | --- |
+| `-n N` | Comparators per species (default 5) |
+| `--min-completeness` | CheckM floor, default 95; genomes without a score are kept |
+| `--min-contiguity` | Largest contig as a share of the genome, default 0.70 |
+| `--levels` | Preferred assembly levels (default `complete_genome,chromosome`) |
+| `--no-genus-fallback` | Do not top up short species from the genus |
+| `--max-genus-species` | Treat a genus as tight enough for fallback up to this many species (default 10) |
+| `--manifest-only` | Select and write the manifest, download nothing |
+| `--no-focal` | Skip the focal genomes themselves |
+| `--outdir DIR` | Download folder (default `genomes`) |
 
-From the admitted pool, selection is deterministic — the same inputs always give the same
-manifest — and takes the species reference genome first, then one genome per BioProject in
-turn. That round-robin is the main safeguard against filling every slot with near-identical
-isolates from a single outbreak study.
+A genome is admitted if its assembly level is Complete Genome or Chromosome, **or** its
+largest contig covers at least `--min-contiguity` of the total. These are deliberately an or:
+complete genomes split over several replicons score low on contiguity, so requiring it would
+discard them. The CheckM floor is waived for a species only when *every* qualifying genome
+falls below it, which happens where the marker set fits a lineage poorly; such genomes are
+marked `completeness_waived`.
 
-Where a species has too few genomes, the quota is topped up from the same **genus**, but only
-where that is meaningful: for an unassigned `sp.` taxon, whose species rank is a placeholder
-for an isolate that was never named, or for a genus tight enough to stay comparable
-(`--max-genus-species`, default 10 species with genomes). Broad genera are deliberately left
-short — filling *Helicobacter hepaticus* from a genus of 23 species would mostly supply
-*H. pylori*, which is too divergent to be informative. Genus-level picks take at most one
-genome per species, and are labelled `rank_used=genus` with the genus's species count, so a
-cross-species comparator is never mistaken for a conspecific one. Use `--no-genus-fallback`
-to disable this.
+Selection is deterministic and takes the species reference genome first, then one genome per
+BioProject in turn, so a single study cannot fill every slot. Species with too few genomes
+are topped up from the genus, but only for unassigned `sp.` taxa or genera within
+`--max-genus-species`; broader genera are left short rather than filled with distant
+relatives. Genus picks take one genome per species and are labelled `rank_used=genus`.
+Remaining shortfalls are reported per species with their cause.
 
-Bear in mind what the two ranks mean: within a species, an element's absence suggests recent
-gain or loss, whereas across species it may reflect nothing more than divergence.
-
-Any remaining shortfall is downloaded as-is and reported per species with its cause, so
-"no other genomes exist" is distinguishable from "candidates failed a filter".
-
-The run writes two tables. `results/comparator_manifest.tsv` has one row per genome,
-recording its role (focal or comparator), species, assembly level, contiguity, CheckM
-completeness, BioProject, `admitted_by` (level or contiguity), `rank_used` (species or
-genus) and the shortfall for its species. Alongside it,
-`results/comparator_manifest_summary.tsv` collapses that to **one row per focal genome** —
-how many comparators it ended up with, how many came from the species and how many from the
-genus, how many BioProjects they span, the comparator species and accessions, and a `notes`
-column flagging waived floors, genus fallback and broad genera. Read the summary first and
-drop into the manifest for detail. The manifest is
-committed, while `genomes/` is git-ignored: the sequences are large, hosted by NCBI, and can
-be re-fetched from the manifest. Re-running skips genomes already on disk, so an interrupted
-download resumes.
+Two tables are written: `results/comparator_manifest.tsv`, one row per genome, and
+`results/comparator_manifest_summary.tsv`, one row per focal genome with its comparator
+counts, species and a `notes` column flagging waived floors, genus fallback and broad
+genera. Read the summary first. Both are committed; `genomes/` is git-ignored and
+re-fetchable from the manifest. Re-running skips genomes already on disk.
 
 ## AI usage statement
 
