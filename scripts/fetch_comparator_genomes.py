@@ -483,9 +483,9 @@ def main(argv=None):
     p.add_argument("--no-genus-fallback", dest="genus_fallback", action="store_false",
                    help="do not top up short species with genomes of other species in "
                         "the same genus")
-    p.add_argument("--max-genus-species", type=int, default=8,
+    p.add_argument("--max-genus-species", type=int, default=10,
                    help="treat a genus as tight enough for fallback when it has at most "
-                        "this many species with genomes (default: 8). Unassigned 'sp.' "
+                        "this many species with genomes (default: 10). Unassigned 'sp.' "
                         "taxa always qualify, having no usable species rank.")
     p.add_argument("--no-focal", action="store_true",
                    help="do not download the focal genomes themselves")

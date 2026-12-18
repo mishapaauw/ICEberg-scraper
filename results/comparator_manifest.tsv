@@ -223,8 +223,12 @@ comparator	GCF_007964685.1	Mannheimia haemolytica	75985	GCA_000376645.1		Complet
 comparator	GCF_030370135.1	Mannheimia haemolytica	75985	GCA_000376645.1		Complete Genome	1.0000	98.33	PRJNA960937		level		species			5	5	0
 comparator	GCF_000963635.1	Mannheimia haemolytica	75985	GCA_000376645.1		Complete Genome	1.0000	98.26	PRJNA277374		level		species			5	5	0
 comparator	GCF_002285615.1	Mannheimia haemolytica	75985	GCA_000376645.1		Complete Genome	1.0000	98.23	PRJNA172854		level		species			5	5	0
-focal	GCA_000067205.1	Bordetella petrii	94624	GCA_000067205.1	219;220;221;222	Complete Genome	1.0000	99.89	PRJNA28135	reference genome						5	1	4
-comparator	GCF_017356245.1	Bordetella petrii	94624	GCA_000067205.1		Contig	0.7680	99.8	PRJNA708297		contiguity		species			5	1	4
+focal	GCA_000067205.1	Bordetella petrii	94624	GCA_000067205.1	219;220;221;222	Complete Genome	1.0000	99.89	PRJNA28135	reference genome						5	5	0
+comparator	GCF_017356245.1	Bordetella petrii	94624	GCA_000067205.1		Contig	0.7680	99.8	PRJNA708297		contiguity		species			5	5	0
+comparator	GCF_034424645.1	Bordetella avium	94624	GCA_000067205.1		Complete Genome	1.0000	99.92	PRJNA1047486	reference genome	level		genus	Bordetella	10	5	5	0
+comparator	GCF_900636925.1	Bordetella bronchiseptica	94624	GCA_000067205.1		Complete Genome	1.0000	99.92	PRJEB6403	reference genome	level		genus	Bordetella	10	5	5	0
+comparator	GCF_900637615.1	Bordetella hinzii	94624	GCA_000067205.1		Complete Genome	1.0000	99.1	PRJEB6403	reference genome	level		genus	Bordetella	10	5	5	0
+comparator	GCF_020735925.1	Bordetella parapertussis	94624	GCA_000067205.1		Complete Genome	1.0000	98.68	PRJNA231221	reference genome	level		genus	Bordetella	10	5	5	0
 focal	GCA_001038675.1	Pectobacterium carotovorum	180957	GCA_001038675.1	1088	Contig	0.2250	97.66	PRJNA72121							5	5	0
 comparator	GCF_009873295.1	Pectobacterium brasiliense	180957	GCA_001038675.1		Complete Genome	1.0000	98.32	PRJNA599934	reference genome	level		species			5	5	0
 comparator	GCF_062052476.1	Pectobacterium brasiliense	180957	GCA_001038675.1		Complete Genome	1.0000	99.48	PRJNA1423221		level		species			5	5	0

@@ -134,7 +134,7 @@ isolates from a single outbreak study.
 Where a species has too few genomes, the quota is topped up from the same **genus**, but only
 where that is meaningful: for an unassigned `sp.` taxon, whose species rank is a placeholder
 for an isolate that was never named, or for a genus tight enough to stay comparable
-(`--max-genus-species`, default 8 species with genomes). Broad genera are deliberately left
+(`--max-genus-species`, default 10 species with genomes). Broad genera are deliberately left
 short — filling *Helicobacter hepaticus* from a genus of 23 species would mostly supply
 *H. pylori*, which is too divergent to be informative. Genus-level picks take at most one
 genome per species, and are labelled `rank_used=genus` with the genus's species count, so a

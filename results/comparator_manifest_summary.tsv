@@ -3,7 +3,7 @@ GCA_001190925.1	Azoarcus sp.	198107	1	1077	Complete Genome	1.0000	2	5	3	0	2	2	Az
 GCA_000010525.1	Azorhizobium caulinodans	7	1	942	Complete Genome	1.0000	0	5	5	0	0	0			no comparators found
 GCA_000009045.1	Bacillus subtilis	1423	1	59	Complete Genome	1.0000	5	5	0	5	0	5	Bacillus subtilis	GCF_000344745.1;GCF_000789275.1;GCF_001697265.1;GCF_041053155.1;GCF_047120225.1	
 GCA_000025985.1	Bacteroides fragilis	817	1	152	Complete Genome	0.9930	5	5	0	5	0	5	Bacteroides fragilis	GCF_030294885.1;GCF_040687825.1;GCF_028743275.1;GCF_062023761.1;GCF_023702735.1	
-GCA_000067205.1	Bordetella petrii	94624	4	219;220;221;222	Complete Genome	1.0000	1	5	4	1	0	1	Bordetella petrii	GCF_017356245.1	
+GCA_000067205.1	Bordetella petrii	94624	4	219;220;221;222	Complete Genome	1.0000	5	5	0	1	4	4	Bordetella avium;Bordetella bronchiseptica;Bordetella hinzii;Bordetella parapertussis;Bordetella petrii	GCF_017356245.1;GCF_034424645.1;GCF_900636925.1;GCF_900637615.1;GCF_020735925.1	genus fallback: Bordetella (10 species)
 GCA_011058315.1	Chryseobacterium sp.	2713414	1	1625	Complete Genome	1.0000	5	5	0	0	5	3	Chryseobacterium arthrosphaerae;Chryseobacterium gallinarum;Chryseobacterium indologenes;Chryseobacterium lactis;Chryseobacterium sp.	GCF_001021975.1;GCF_002208925.2;GCF_003812705.1;GCF_003815715.1;GCF_003815755.1	genus fallback: Chryseobacterium (43 species); BROAD genus: comparators may be distant
 GCA_000009205.2	Clostridium difficile	1496	1	103	Complete Genome	0.9982	5	5	0	5	0	5	Clostridioides difficile	GCF_018885085.1;GCF_002945515.1;GCF_003313545.1;GCF_003313565.1;GCF_003313585.1	
 GCA_000210455.1	Clostridium difficile	1496	1	860	Complete Genome	1.0000	5	5	0	5	0	5	Clostridioides difficile	GCF_018885085.1;GCF_002945515.1;GCF_003313545.1;GCF_003313565.1;GCF_003313585.1	
