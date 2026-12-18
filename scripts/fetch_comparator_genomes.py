@@ -29,6 +29,7 @@ import argparse
 import collections
 import csv
 import os
+import re
 import shutil
 import subprocess
 import sys
@@ -39,7 +40,7 @@ from add_assembly_accessions import DATASETS, api_json, species_taxid
 MANIFEST_COLUMNS = [
     "role", "accession", "species", "species_taxid", "focal_accession",
     "iceberg_ids", "assembly_level", "contiguity", "checkm_completeness",
-    "bioproject", "refseq_category", "admitted_by", "completeness_waived",
+    "bioproject", "refseq_category", "admitted_by", "completeness_waived", "rank_used", "genus", "genus_species_count",
     "n_requested", "n_obtained", "shortfall",
 ]
 
@@ -208,6 +209,39 @@ def select_comparators(candidates, n, exclude):
     return chosen[:n]
 
 
+def genus_of(taxid, cache_dir=None, delay=0.4):
+    """Return (genus taxid, genus name, this taxon's scientific name)."""
+    reports = api_json(f"{DATASETS}taxonomy/taxon/{taxid}/dataset_report",
+                       cache_dir, delay).get("reports") or []
+    if not reports:
+        return "", "", ""
+    taxonomy = reports[0].get("taxonomy", {})
+    genus = (taxonomy.get("classification") or {}).get("genus") or {}
+    name = (taxonomy.get("current_scientific_name") or {}).get("name", "")
+    return str(genus.get("id") or ""), genus.get("name", ""), name
+
+
+def is_unassigned_species(name):
+    """True for placeholder taxa such as 'Delftia sp.', where the species rank
+    carries no information and a genus-level comparison is the only meaningful one."""
+    return bool(re.search(r"\bsp\.?$|\bsp\.\s", (name or "").strip()))
+
+
+def select_by_species(candidates, n, exclude):
+    """Pick up to n candidates, at most one per species.
+
+    Used for genus-level comparators: taking the best genome of each species keeps
+    one well-sequenced relative (Helicobacter pylori, say) from filling every slot.
+    """
+    groups = collections.defaultdict(list)
+    for cand in candidates:
+        if cand["accession"] in exclude or cand["paired"] in exclude:
+            continue
+        groups[cand["species"]].append(cand)
+    best = sorted((sorted(members, key=_rank)[0] for members in groups.values()), key=_rank)
+    return best[:n]
+
+
 def build_manifest(species, args):
     """Choose comparators for every species and return the manifest rows."""
     levels_ok = {LEVEL_NAMES.get(lv, lv) for lv in args.levels}
@@ -238,11 +272,47 @@ def build_manifest(species, args):
                   f"{args.min_completeness:g}; using them anyway", file=sys.stderr)
 
         chosen = select_comparators(admissible, args.num_comparators, focal)
+        for cand in chosen:
+            cand["rank_used"] = "species"
+
+        # top up from the genus where the species cannot fill the quota, but only
+        # where that is meaningful: an unassigned 'sp.' taxon has no usable species
+        # rank at all, and a tight genus stays close enough to compare. Broad genera
+        # (Helicobacter, 23 species, mostly H. pylori) are left short on purpose.
+        genus_note = ""
+        if args.genus_fallback and len(chosen) < args.num_comparators:
+            genus_taxid, genus_name, sci_name = genus_of(taxid, args.cache_dir, args.delay)
+            if genus_taxid:
+                genus_reports = list_species_genomes(genus_taxid, args.levels, args.cache_dir,
+                                                     args.delay, args.max_candidates)
+                genus_cands = [describe(r) for r in genus_reports]
+                n_species = len({c["species"] for c in genus_cands if c["species"]})
+                unassigned = is_unassigned_species(sci_name or entry["species"])
+                if unassigned or n_species <= args.max_genus_species:
+                    pool, _, _ = admit_pool(genus_cands, levels_ok, args, focal)
+                    already = focal | {c["accession"] for c in chosen} | {
+                        c["paired"] for c in chosen if c["paired"]}
+                    extra = select_by_species(pool, args.num_comparators - len(chosen), already)
+                    for cand in extra:
+                        cand["rank_used"] = "genus"
+                        cand["genus"] = genus_name
+                        # recorded so broad-genus fallbacks stay identifiable: an
+                        # unassigned taxon qualifies however wide its genus is
+                        cand["genus_species_count"] = n_species
+                    chosen += extra
+                    genus_note = (f"{genus_name} ({n_species} species"
+                                  + (", unassigned species" if unassigned else "")
+                                  + f"): +{len(extra)}")
+                    print(f"    genus fallback {genus_note}", file=sys.stderr)
+                else:
+                    genus_note = f"{genus_name} too broad ({n_species} species): no fallback"
+                    print(f"    {genus_note}", file=sys.stderr)
+
         obtained, requested = len(chosen), args.num_comparators
         short = max(0, requested - obtained)
         if short:
             shortfalls.append((entry["species"], taxid, obtained, requested,
-                               seen_total, low_completeness))
+                               seen_total, low_completeness, genus_note))
         print(f"    {obtained}/{requested} comparators"
               + (f" (short by {short})" if short else ""), file=sys.stderr)
 
@@ -260,7 +330,9 @@ def build_manifest(species, args):
                 "checkm_completeness": (match or {}).get("checkm_completeness", "") or "",
                 "bioproject": (match or {}).get("bioproject", ""),
                 "refseq_category": (match or {}).get("refseq_category", ""),
-                "admitted_by": "", "n_requested": requested, "n_obtained": obtained,
+                "admitted_by": "", "rank_used": "", "genus": "",
+                "genus_species_count": "", "n_requested": requested,
+                "n_obtained": obtained,
                 "shortfall": short,
             })
         for cand in chosen:
@@ -275,6 +347,9 @@ def build_manifest(species, args):
                 "refseq_category": cand["refseq_category"],
                 "admitted_by": cand["admitted_by"],
                 "completeness_waived": cand.get("completeness_waived", ""),
+                "rank_used": cand.get("rank_used", "species"),
+                "genus": cand.get("genus", ""),
+                "genus_species_count": cand.get("genus_species_count", ""),
                 "n_requested": requested,
                 "n_obtained": obtained, "shortfall": short,
             })
@@ -346,6 +421,13 @@ def main(argv=None):
     p.add_argument("--levels", default="complete_genome,chromosome",
                    help="preferred assembly levels, comma-separated "
                         "(default: complete_genome,chromosome)")
+    p.add_argument("--no-genus-fallback", dest="genus_fallback", action="store_false",
+                   help="do not top up short species with genomes of other species in "
+                        "the same genus")
+    p.add_argument("--max-genus-species", type=int, default=8,
+                   help="treat a genus as tight enough for fallback when it has at most "
+                        "this many species with genomes (default: 8). Unassigned 'sp.' "
+                        "taxa always qualify, having no usable species rank.")
     p.add_argument("--no-focal", action="store_true",
                    help="do not download the focal genomes themselves")
     p.add_argument("--outdir", default="genomes", help="download folder (default: genomes)")
@@ -383,11 +465,13 @@ def main(argv=None):
     if shortfalls:
         print(f"{len(shortfalls)} species returned fewer than {args.num_comparators} "
               "comparators:", file=sys.stderr)
-        for name, taxid, got, want, seen, low in shortfalls:
+        for name, taxid, got, want, seen, low, genus_note in shortfalls:
             reason = f"{seen} candidate(s) found"
             if low:
                 reason += (f", {low} below --min-completeness "
                            f"{args.min_completeness:g}")
+            if genus_note:
+                reason += f"; genus {genus_note}"
             print(f"    {name} (taxid {taxid}): {got}/{want} -- {reason}", file=sys.stderr)
 
     if args.manifest_only:

@@ -1,278 +1,302 @@
-role	accession	species	species_taxid	focal_accession	iceberg_ids	assembly_level	contiguity	checkm_completeness	bioproject	refseq_category	admitted_by	completeness_waived	n_requested	n_obtained	shortfall
-focal	GCA_000010525.1	Azorhizobium caulinodans	7	GCA_000010525.1	942	Complete Genome	1.0000	97.39	PRJDA19267	reference genome			5	0	5
-focal	GCA_000021465.1	Helicobacter pylori	210	GCA_000021465.1	396	Complete Genome	0.9939	96.98	PRJNA32291				5	5	0
-comparator	GCF_003050665.1	Helicobacter pylori	210	GCA_000021465.1		Complete Genome	1.0000	98.16	PRJNA231221	reference genome	level		5	5	0
-comparator	GCF_900119955.1	Helicobacter pylori	210	GCA_000021465.1		Complete Genome	1.0000	99.51	PRJEB17945		level		5	5	0
-comparator	GCF_017821635.1	Helicobacter pylori	210	GCA_000021465.1		Complete Genome	1.0000	99.5	PRJNA715181		level		5	5	0
-comparator	GCF_016757595.1	Helicobacter pylori	210	GCA_000021465.1		Complete Genome	1.0000	99.38	PRJNA625094		level		5	5	0
-comparator	GCF_019974055.1	Helicobacter pylori	210	GCA_000021465.1		Complete Genome	1.0000	99.38	PRJDB11956		level		5	5	0
-focal	GCA_000014625.1	Pseudomonas aeruginosa	287	GCA_000014625.1	175;175;332;384	Complete Genome	1.0000	99.39	PRJNA386				5	5	0
-focal	GCA_000026645.1	Pseudomonas aeruginosa	287	GCA_000026645.1	52	Complete Genome	1.0000	99.82	PRJEA31101				5	5	0
-focal	GCA_000168335.1	Pseudomonas aeruginosa	287	GCA_000168335.1	179	Complete Genome	1.0000	99.39	PRJNA16851				5	5	0
-focal	GCA_003665495.1	Pseudomonas aeruginosa	287	GCA_003665495.1	1996	Chromosome	0.0416	99.39	PRJNA475459				5	5	0
-focal	GCA_004102665.1	Pseudomonas aeruginosa	287	GCA_004102665.1	1744;1744	Complete Genome	1.0000	99.82	PRJNA489238				5	5	0
-focal	GCA_016134915.1	Pseudomonas aeruginosa	287	GCA_016134915.1	2002	Complete Genome	1.0000	98.12	PRJNA638052				5	5	0
-comparator	GCF_000006765.1	Pseudomonas aeruginosa	287	GCA_000014625.1;GCA_000026645.1;GCA_000168335.1;GCA_003665495.1;GCA_004102665.1;GCA_016134915.1		Complete Genome	1.0000	99.61	PRJNA331	reference genome	level		5	5	0
-comparator	GCF_001045685.1	Pseudomonas aeruginosa	287	GCA_000014625.1;GCA_000026645.1;GCA_000168335.1;GCA_003665495.1;GCA_004102665.1;GCA_016134915.1		Complete Genome	1.0000	99.82	PRJNA285827		level		5	5	0
-comparator	GCF_009676765.1	Pseudomonas aeruginosa	287	GCA_000014625.1;GCA_000026645.1;GCA_000168335.1;GCA_003665495.1;GCA_004102665.1;GCA_016134915.1		Complete Genome	1.0000	99.82	PRJNA589136		level		5	5	0
-comparator	GCF_009676785.1	Pseudomonas aeruginosa	287	GCA_000014625.1;GCA_000026645.1;GCA_000168335.1;GCA_003665495.1;GCA_004102665.1;GCA_016134915.1		Complete Genome	1.0000	99.79	PRJNA589137		level		5	5	0
-comparator	GCF_016864415.1	Pseudomonas aeruginosa	287	GCA_000014625.1;GCA_000026645.1;GCA_000168335.1;GCA_003665495.1;GCA_004102665.1;GCA_016134915.1		Complete Genome	1.0000	99.77	PRJNA328898		level		5	5	0
-focal	GCA_003008495.1	Pseudomonas stutzeri	316	GCA_003008495.1	1580	Complete Genome	1.0000	99.44	PRJNA437196				5	5	0
-comparator	GCF_019704535.1	Stutzerimonas stutzeri	316	GCA_003008495.1		Complete Genome	1.0000	99.56	PRJDB11796	reference genome	level		5	5	0
-comparator	GCF_015291885.1	Stutzerimonas stutzeri	316	GCA_003008495.1		Complete Genome	1.0000	99.81	PRJNA522963		level		5	5	0
-comparator	GCF_016028655.1	Stutzerimonas stutzeri	316	GCA_003008495.1		Complete Genome	1.0000	99.81	PRJNA231221		level		5	5	0
-comparator	GCF_019203165.1	Stutzerimonas stutzeri	316	GCA_003008495.1		Complete Genome	1.0000	99.81	PRJNA741826		level		5	5	0
-comparator	GCF_038500045.1	Stutzerimonas stutzeri	316	GCA_003008495.1		Complete Genome	1.0000	99.81	PRJNA1101843		level		5	5	0
-focal	GCA_000012245.1	Pseudomonas syringae	317	GCA_000012245.1	1812	Complete Genome	1.0000	99.65	PRJNA323				5	5	0
-focal	GCA_000344355.2	Pseudomonas syringae	317	GCA_000344355.2	1827;1839	Complete Genome	0.9888	98.22	PRJNA74965				5	5	0
-focal	GCA_000344475.3	Pseudomonas syringae	317	GCA_000344475.3	1831;1833;1834;1835	Complete Genome	0.9892	98.24	PRJNA76165				5	5	0
-focal	GCA_000452445.3	Pseudomonas syringae	317	GCA_000452445.3	1822	Complete Genome	0.9741	99.41	PRJNA211606				5	5	0
-focal	GCA_000452565.3	Pseudomonas syringae	317	GCA_000452565.3	1832	Complete Genome	1.0000	99.53	PRJNA211415				5	5	0
-focal	GCA_000452705.3	Pseudomonas syringae	317	GCA_000452705.3	1823	Complete Genome	0.9908	98.35	PRJNA211401				5	5	0
-focal	GCA_000648735.3	Pseudomonas syringae	317	GCA_000648735.3	1825;1837	Complete Genome	0.9888	98.22	PRJNA71845				5	5	0
-focal	GCA_000988395.1	Pseudomonas syringae	317	GCA_000988395.1	1821	Complete Genome	0.9912	99.03	PRJNA198196				5	5	0
-focal	GCA_001913215.1	Pseudomonas syringae	317	GCA_001913215.1	1829;1836;1841;1842	Complete Genome	0.9887	98.22	PRJNA339321				5	5	0
-focal	GCA_001913235.1	Pseudomonas syringae	317	GCA_001913235.1	1817;1826;1838	Complete Genome	0.9805	98.22	PRJNA339322				5	5	0
-focal	GCA_002024285.1	Pseudomonas syringae	317	GCA_002024285.1	1815;1828;1840	Complete Genome	0.9888	98.22	PRJNA374400				5	5	0
-focal	GCA_002024305.1	Pseudomonas syringae	317	GCA_002024305.1	1814;1816;1824	Complete Genome	0.9888	98.22	PRJNA374400				5	5	0
-focal	GCA_002763655.1	Pseudomonas syringae	317	GCA_002763655.1	1813;1843	Complete Genome	0.9796	98.67	PRJNA416853				5	5	0
-focal	GCA_003665415.1	Pseudomonas syringae	317	GCA_003665415.1	1818;1830	Complete Genome	0.9882	98.62	PRJNA495613				5	5	0
-focal	GCA_900235815.1	Pseudomonas syringae	317	GCA_900235815.1	1820	Complete Genome	0.9427	99.52	PRJEB23287				5	5	0
-focal	GCA_900235885.1	Pseudomonas syringae	317	GCA_900235885.1	1819	Complete Genome	0.9500	96.06	PRJEB23287				5	5	0
-comparator	GCF_018394375.1	Pseudomonas syringae	317	GCA_000012245.1;GCA_000344355.2;GCA_000344475.3;GCA_000452445.3;GCA_000452565.3;GCA_000452705.3;GCA_000648735.3;GCA_000988395.1;GCA_001913215.1;GCA_001913235.1;GCA_002024285.1;GCA_002024305.1;GCA_002763655.1;GCA_003665415.1;GCA_900235815.1;GCA_900235885.1		Complete Genome	0.9931	99.73	PRJNA728054	reference genome	level		5	5	0
-comparator	GCF_056155825.1	Pseudomonas syringae	317	GCA_000012245.1;GCA_000344355.2;GCA_000344475.3;GCA_000452445.3;GCA_000452565.3;GCA_000452705.3;GCA_000648735.3;GCA_000988395.1;GCA_001913215.1;GCA_001913235.1;GCA_002024285.1;GCA_002024305.1;GCA_002763655.1;GCA_003665415.1;GCA_900235815.1;GCA_900235885.1		Complete Genome	1.0000	99.73	PRJNA1321359		level		5	5	0
-comparator	GCF_000452585.2	Pseudomonas syringae	317	GCA_000012245.1;GCA_000344355.2;GCA_000344475.3;GCA_000452445.3;GCA_000452565.3;GCA_000452705.3;GCA_000648735.3;GCA_000988395.1;GCA_001913215.1;GCA_001913235.1;GCA_002024285.1;GCA_002024305.1;GCA_002763655.1;GCA_003665415.1;GCA_900235815.1;GCA_900235885.1		Complete Genome	1.0000	99.7	PRJNA211412		level		5	5	0
-comparator	GCF_015680915.2	Pseudomonas syringae	317	GCA_000012245.1;GCA_000344355.2;GCA_000344475.3;GCA_000452445.3;GCA_000452565.3;GCA_000452705.3;GCA_000648735.3;GCA_000988395.1;GCA_001913215.1;GCA_001913235.1;GCA_002024285.1;GCA_002024305.1;GCA_002763655.1;GCA_003665415.1;GCA_900235815.1;GCA_900235885.1		Complete Genome	1.0000	99.7	PRJNA167409		level		5	5	0
-comparator	GCF_018388525.1	Pseudomonas syringae	317	GCA_000012245.1;GCA_000344355.2;GCA_000344475.3;GCA_000452445.3;GCA_000452565.3;GCA_000452705.3;GCA_000648735.3;GCA_000988395.1;GCA_001913215.1;GCA_001913235.1;GCA_002024285.1;GCA_002024305.1;GCA_002763655.1;GCA_003665415.1;GCA_900235815.1;GCA_900235885.1		Complete Genome	1.0000	99.7	PRJNA728054		level		5	5	0
-focal	GCA_001676765.1	Mesorhizobium loti	381	GCA_001676765.1	1098;1103;1108	Complete Genome	0.9366	99.5	PRJNA325064				5	2	3
-comparator	GCF_013170845.1	Mesorhizobium loti	381	GCA_001676765.1		Complete Genome	1.0000	98.89	PRJNA496338		level		5	2	3
-comparator	GCF_013170705.1	Mesorhizobium loti	381	GCA_001676765.1		Complete Genome	1.0000	96.77	PRJNA496338		level		5	2	3
-focal	GCA_000092545.1	Legionella pneumophila	446	GCA_000092545.1	1079;1091	Complete Genome	1.0000	98.39	PRJNA17491				5	5	0
-comparator	GCF_001941585.1	Legionella pneumophila	446	GCA_000092545.1		Complete Genome	1.0000	99.4	PRJNA292755	reference genome	level		5	5	0
-comparator	GCF_000008485.1	Legionella pneumophila	446	GCA_000092545.1		Complete Genome	1.0000	99.4	PRJNA22		level		5	5	0
-comparator	GCF_001752745.1	Legionella pneumophila	446	GCA_000092545.1		Complete Genome	1.0000	99.4	PRJNA323476		level		5	5	0
-comparator	GCF_006364635.1	Legionella pneumophila	446	GCA_000092545.1		Complete Genome	1.0000	99.4	PRJNA231221		level		5	5	0
-comparator	GCF_009664815.1	Legionella pneumophila	446	GCA_000092545.1		Complete Genome	1.0000	99.4	PRJNA556438		level		5	5	0
-focal	GCA_000173875.1	N. mucosa	488	GCA_000173875.1	2009	Contig	0.0427	98.77	PRJNA30477				5	5	0
-comparator	GCF_002073715.2	Neisseria mucosa	488	GCA_000173875.1		Complete Genome	1.0000	99.83	PRJNA231221		level		5	5	0
-comparator	GCF_055391185.1	Neisseria mucosa	488	GCA_000173875.1		Complete Genome	1.0000	99.59	PRJDB20694		level		5	5	0
-comparator	GCF_052161875.1	Neisseria mucosa	488	GCA_000173875.1		Complete Genome	1.0000	99.39	PRJNA1280957		level		5	5	0
-comparator	GCF_900454435.1	Neisseria mucosa	488	GCA_000173875.1		Contig	0.7098	99.43	PRJEB6403		contiguity		5	5	0
-comparator	GCF_013267835.1	Neisseria mucosa	488	GCA_000173875.1		Complete Genome	1.0000	99.04	PRJNA231221		level		5	5	0
-focal	GCA_002197345.1	Enterobacter sp.	550	GCA_002197345.1	1995	Complete Genome	1.0000	97.58	PRJNA387717				5	5	0
-comparator	GCF_905331265.2	Enterobacter cloacae	550	GCA_002197345.1		Complete Genome	0.9728	99.35	PRJEB42440	reference genome	level		5	5	0
-comparator	GCF_016864115.1	Enterobacter cloacae	550	GCA_002197345.1		Complete Genome	1.0000	99.3	PRJNA576640		level		5	5	0
-comparator	GCF_040834085.1	Enterobacter cloacae	550	GCA_002197345.1		Complete Genome	1.0000	99.24	PRJNA1134078		level		5	5	0
-comparator	GCF_000235765.1	Enterobacter cloacae	550	GCA_002197345.1		Complete Genome	1.0000	99.2	PRJNA74737		level		5	5	0
-comparator	GCF_058355435.1	Enterobacter cloacae	550	GCA_002197345.1		Complete Genome	1.0000	99	PRJNA1477309		level		5	5	0
-focal	GCA_000009885.1	Klebsiella pneumoniae	573	GCA_000009885.1	126	Complete Genome	0.9590	98.58	PRJDA21069				5	5	0
-comparator	GCF_000240185.1	Klebsiella pneumoniae	573	GCA_000009885.1		Complete Genome	0.9387	97.27	PRJNA78789	reference genome	level		5	5	0
-comparator	GCF_029026865.1	Klebsiella pneumoniae	573	GCA_000009885.1		Complete Genome	1.0000	98.59	PRJNA691968		level		5	5	0
-comparator	GCF_011045595.1	Klebsiella pneumoniae	573	GCA_000009885.1		Complete Genome	1.0000	98.46	PRJNA559783		level		5	5	0
-comparator	GCF_062114076.1	Klebsiella pneumoniae	573	GCA_000009885.1		Complete Genome	1.0000	98.41	PRJNA1468162		level		5	5	0
-comparator	GCF_020911805.1	Klebsiella pneumoniae	573	GCA_000009885.1		Complete Genome	1.0000	98.27	PRJNA778913		level		5	5	0
-focal	GCA_000069965.1	Proteus mirabilis	584	GCA_000069965.1	375;40	Complete Genome	0.9911	99.18	PRJNA12624	reference genome			5	5	0
-focal	GCA_014931585.1	Proteus mirabilis	584	GCA_014931585.1	1779	Complete Genome	1.0000	92.85	PRJNA601609				5	5	0
-comparator	GCF_050211395.1	Proteus mirabilis	584	GCA_000069965.1;GCA_014931585.1		Complete Genome	1.0000	97.23	PRJNA1256243		level		5	5	0
-comparator	GCF_013357585.1	Proteus mirabilis	584	GCA_000069965.1;GCA_014931585.1		Complete Genome	1.0000	97.07	PRJNA633229		level		5	5	0
-comparator	GCF_002055685.1	Proteus mirabilis	584	GCA_000069965.1;GCA_014931585.1		Complete Genome	1.0000	96.94	PRJNA292904		level		5	5	0
-comparator	GCF_001640985.1	Proteus mirabilis	584	GCA_000069965.1;GCA_014931585.1		Complete Genome	1.0000	96.8	PRJNA318385		level		5	5	0
-comparator	GCF_039566985.1	Proteus mirabilis	584	GCA_000069965.1;GCA_014931585.1		Complete Genome	1.0000	96.62	PRJNA982542		level		5	5	0
-focal	GCA_000022585.1	Vibrio cholerae	666	GCA_000022585.1	16	Complete Genome	0.7435	99.34	PRJNA33555				5	5	0
-comparator	GCF_008369605.1	Vibrio cholerae	666	GCA_000022585.1		Complete Genome	0.7125	99.52	PRJNA560225	reference genome	level		5	5	0
-comparator	GCF_003574155.1	Vibrio cholerae	666	GCA_000022585.1		Complete Genome	1.0000	99.56	PRJDB7008		level		5	5	0
-comparator	GCF_055389885.1	Vibrio cholerae	666	GCA_000022585.1		Complete Genome	1.0000	99.32	PRJDB18651		level		5	5	0
-comparator	GCF_000969235.1	Vibrio cholerae	666	GCA_000022585.1		Complete Genome	1.0000	98.93	PRJNA188525		level		5	5	0
-comparator	GCF_000969265.1	Vibrio cholerae	666	GCA_000022585.1		Complete Genome	1.0000	97.77	PRJNA188527		level		5	5	0
-focal	GCA_000009745.1	Vibrio vulnificus	672	GCA_000009745.1	181_IME	Complete Genome	0.6377	99.31	PRJNA1430				5	5	0
-comparator	GCF_002224265.1	Vibrio vulnificus	672	GCA_000009745.1		Complete Genome	0.6523	98.22	PRJNA295776	reference genome	level		5	5	0
-comparator	GCF_046581405.1	Vibrio vulnificus	672	GCA_000009745.1		Complete Genome	0.9757	99.16	PRJNA553648		level		5	5	0
-comparator	GCF_009764115.1	Vibrio vulnificus	672	GCA_000009745.1		Complete Genome	0.6644	97.54	PRJNA266293		level		5	5	0
-comparator	GCF_056820805.1	Vibrio vulnificus	672	GCA_000009745.1		Complete Genome	0.6582	97.61	PRJNA1451777		level		5	5	0
-comparator	GCF_002215135.1	Vibrio vulnificus	672	GCA_000009745.1		Complete Genome	0.6574	97.14	PRJNA312018		level		5	5	0
-focal	GCA_008085875.1	H. somni	731	GCA_008085875.1	1716	Complete Genome	1.0000	93.53	PRJNA560604				5	5	0
-comparator	GCF_000019405.1	Histophilus somni	731	GCA_008085875.1		Complete Genome	1.0000	99.8	PRJNA388	reference genome	level		5	5	0
-comparator	GCF_040008275.1	Histophilus somni	731	GCA_008085875.1		Complete Genome	1.0000	97.8	PRJNA1109370		level		5	5	0
-comparator	GCF_049545085.1	Histophilus somni	731	GCA_008085875.1		Complete Genome	1.0000	95.31	PRJNA1246242		level		5	5	0
-comparator	GCF_059429435.1	Histophilus somni	731	GCA_008085875.1		Complete Genome	1.0000	95.31	PRJNA1460786		level		5	5	0
-comparator	GCF_059429475.1	Histophilus somni	731	GCA_008085875.1		Complete Genome	1.0000	95.15	PRJNA1460786		level		5	5	0
-focal	GCA_013285285.1	Glaesserella parasuis	738	GCA_013285285.1	1713	Complete Genome	0.9803	92.6	PRJNA635533				5	5	0
-focal	GCA_016845695.1	Glaesserella parasuis	738	GCA_016845695.1	1692	Complete Genome	0.9845	92.98	PRJNA698302				5	5	0
-comparator	GCF_009831435.1	Glaesserella parasuis	738	GCA_013285285.1;GCA_016845695.1		Complete Genome	1.0000	97.88	PRJNA432467		level		5	5	0
-comparator	GCF_000021885.1	Glaesserella parasuis	738	GCA_013285285.1;GCA_016845695.1		Complete Genome	1.0000	97.38	PRJNA31099		level		5	5	0
-comparator	GCF_058061885.1	Glaesserella parasuis	738	GCA_013285285.1;GCA_016845695.1		Complete Genome	1.0000	96.6	PRJNA1472905		level		5	5	0
-comparator	GCF_003288155.1	Glaesserella parasuis	738	GCA_013285285.1;GCA_016845695.1		Complete Genome	1.0000	96.56	PRJNA413741		level		5	5	0
-comparator	GCF_013373555.1	Glaesserella parasuis	738	GCA_013285285.1;GCA_016845695.1		Complete Genome	1.0000	95.68	PRJNA551876		level		5	5	0
-focal	GCA_000234745.1	Pasteurella multocida	747	GCA_000234745.1	440	Complete Genome	1.0000	97.51	PRJNA70829				5	5	0
-comparator	GCF_002073255.2	Pasteurella multocida	747	GCA_000234745.1		Complete Genome	0.9984	98.52	PRJNA231221	reference genome	level		5	5	0
-comparator	GCF_032598635.1	Pasteurella multocida	747	GCA_000234745.1		Complete Genome	1.0000	99.03	PRJNA648681		level		5	5	0
-comparator	GCF_023572905.1	Pasteurella multocida	747	GCA_000234745.1		Complete Genome	1.0000	98.99	PRJNA839711		level		5	5	0
-comparator	GCF_050157095.1	Pasteurella multocida	747	GCA_000234745.1		Complete Genome	1.0000	98.98	PRJNA1246242		level		5	5	0
-comparator	GCF_061150205.1	Pasteurella multocida	747	GCA_000234745.1		Complete Genome	1.0000	98.98	PRJNA1509033		level		5	5	0
-focal	GCA_000025985.1	Bacteroides fragilis	817	GCA_000025985.1	152	Complete Genome	0.9930	99	PRJNA46	reference genome			5	5	0
-comparator	GCF_030294885.1	Bacteroides fragilis	817	GCA_000025985.1		Complete Genome	1.0000	99.39	PRJNA910954		level		5	5	0
-comparator	GCF_040687825.1	Bacteroides fragilis	817	GCA_000025985.1		Complete Genome	1.0000	99.39	PRJNA982086		level		5	5	0
-comparator	GCF_028743275.1	Bacteroides fragilis	817	GCA_000025985.1		Complete Genome	1.0000	99.23	PRJNA933627		level		5	5	0
-comparator	GCF_062023761.1	Bacteroides fragilis	817	GCA_000025985.1		Complete Genome	1.0000	99.23	PRJNA1534179		level		5	5	0
-comparator	GCF_023702735.1	Bacteroides fragilis	817	GCA_000025985.1		Complete Genome	1.0000	99.11	PRJNA845095		level		5	5	0
-focal	GCA_000009665.1	Staphylococcus aureus	1280	GCA_000009665.1	224	Complete Genome	0.9914	98.01	PRJNA263				5	5	0
-comparator	GCF_000013425.1	Staphylococcus aureus	1280	GCA_000009665.1		Complete Genome	1.0000	97.59	PRJNA237	reference genome	level		5	5	0
-comparator	GCF_003264775.1	Staphylococcus aureus	1280	GCA_000009665.1		Complete Genome	1.0000	98.83	PRJNA438470		level		5	5	0
-comparator	GCF_003264815.1	Staphylococcus aureus	1280	GCA_000009665.1		Complete Genome	1.0000	98.77	PRJNA438472		level		5	5	0
-comparator	GCF_045862735.1	Staphylococcus aureus	1280	GCA_000009665.1		Complete Genome	1.0000	98.77	PRJDB12301		level		5	5	0
-comparator	GCF_002097595.2	Staphylococcus aureus	1280	GCA_000009665.1		Complete Genome	1.0000	98.71	PRJNA319679		level		5	5	0
-focal	GCA_902858935.1	Streptococcus salivarius	1304	GCA_902858935.1	456_IME	Scaffold	0.2015	98.7	PRJEB37539				5	5	0
-comparator	GCF_000253315.1	Streptococcus salivarius	1304	GCA_902858935.1		Complete Genome	1.0000	99.45	PRJEA67171	reference genome	level		5	5	0
-comparator	GCF_000305335.2	Streptococcus salivarius	1304	GCA_902858935.1		Complete Genome	1.0000	99.1	PRJNA68129		level		5	5	0
-comparator	GCF_055536855.1	Streptococcus salivarius	1304	GCA_902858935.1		Complete Genome	1.0000	98.85	PRJNA1219549		level		5	5	0
-comparator	GCF_046531615.1	Streptococcus salivarius	1304	GCA_902858935.1		Complete Genome	1.0000	98.56	PRJNA1078527		level		5	5	0
-comparator	GCF_046531525.1	Streptococcus salivarius	1304	GCA_902858935.1		Complete Genome	1.0000	98.53	PRJNA1078520		level		5	5	0
-focal	GCA_000014305.1	Streptococcus suis	1307	GCA_000014305.1	311	Complete Genome	1.0000	88.18	PRJNA17153				5	5	0
-focal	GCA_001610935.1	Streptococcus suis	1307	GCA_001610935.1	1884	Complete Genome	1.0000	98.32	PRJNA295196				5	5	0
-comparator	GCF_000026745.1	Streptococcus suis	1307	GCA_000014305.1;GCA_001610935.1		Complete Genome	0.9887	99.88	PRJEA32237	reference genome	level		5	5	0
-comparator	GCF_900475585.1	Streptococcus suis	1307	GCA_000014305.1;GCA_001610935.1		Complete Genome	1.0000	99.88	PRJEB6403		level		5	5	0
-comparator	GCF_037940715.1	Streptococcus suis	1307	GCA_000014305.1;GCA_001610935.1		Complete Genome	1.0000	99.24	PRJNA1081811		level		5	5	0
-comparator	GCF_024583075.1	Streptococcus suis	1307	GCA_000014305.1;GCA_001610935.1		Complete Genome	1.0000	99.2	PRJNA855487		level		5	5	0
-comparator	GCF_055686225.1	Streptococcus suis	1307	GCA_000014305.1;GCA_001610935.1		Complete Genome	1.0000	99.17	PRJNA1378434		level		5	5	0
-focal	GCA_000007465.2	Streptococcus mutans	1309	GCA_000007465.2	395	Complete Genome	1.0000	99.47	PRJNA333				5	5	0
-comparator	GCF_019048645.1	Streptococcus mutans	1309	GCA_000007465.2		Complete Genome	1.0000	99.57	PRJNA231221	reference genome	level		5	5	0
-comparator	GCF_006739205.1	Streptococcus mutans	1309	GCA_000007465.2		Complete Genome	1.0000	99.57	PRJDB8042		level		5	5	0
-comparator	GCF_900475095.1	Streptococcus mutans	1309	GCA_000007465.2		Complete Genome	1.0000	99.57	PRJEB6403		level		5	5	0
-comparator	GCF_000817065.1	Streptococcus mutans	1309	GCA_000007465.2		Complete Genome	1.0000	99.47	PRJNA231968		level		5	5	0
-comparator	GCF_000091645.1	Streptococcus mutans	1309	GCA_000007465.2		Complete Genome	1.0000	99.45	PRJDA28997		level		5	5	0
-focal	GCA_000007265.1	Streptococcus agalactiae	1311	GCA_000007265.1	377	Complete Genome	1.0000	99.55	PRJNA330				5	5	0
-focal	GCA_000196055.1	Streptococcus agalactiae	1311	GCA_000196055.1	159;160	Complete Genome	1.0000	99.04	PRJNA334				5	5	0
-focal	GCA_002025025.1	Streptococcus agalactiae	1311	GCA_002025025.1	791	Complete Genome	1.0000	98.52	PRJNA374480				5	5	0
-comparator	GCF_949788565.1	Streptococcus agalactiae	1311	GCA_000007265.1;GCA_000196055.1;GCA_002025025.1		Complete Genome	0.9985	98.33	PRJEB45565	reference genome	level		5	5	0
-comparator	GCF_002289205.1	Streptococcus agalactiae	1311	GCA_000007265.1;GCA_000196055.1;GCA_002025025.1		Complete Genome	1.0000	99.55	PRJNA395243		level		5	5	0
-comparator	GCF_900155855.1	Streptococcus agalactiae	1311	GCA_000007265.1;GCA_000196055.1;GCA_002025025.1		Complete Genome	1.0000	99.55	PRJEB18603		level		5	5	0
-comparator	GCF_001448985.1	Streptococcus agalactiae	1311	GCA_000007265.1;GCA_000196055.1;GCA_002025025.1		Complete Genome	1.0000	99.53	PRJNA296923		level		5	5	0
-comparator	GCF_001712835.1	Streptococcus agalactiae	1311	GCA_000007265.1;GCA_000196055.1;GCA_002025025.1		Complete Genome	1.0000	99.53	PRJNA293858		level		5	5	0
-focal	GCA_030127445.1	Streptococcus pneumoniae	1313	GCA_030127445.1	613_IME	Complete Genome	1.0000	98.38	PRJNA886703				5	5	0
-comparator	GCF_001457635.1	Streptococcus pneumoniae	1313	GCA_030127445.1		Complete Genome	1.0000	98.4	PRJEB6403	reference genome	level		5	5	0
-comparator	GCF_022070005.1	Streptococcus pneumoniae	1313	GCA_030127445.1		Complete Genome	1.0000	99.78	PRJNA514780		level		5	5	0
-comparator	GCF_022558605.1	Streptococcus pneumoniae	1313	GCA_030127445.1		Complete Genome	1.0000	99.76	PRJNA656385		level		5	5	0
-comparator	GCF_033096385.1	Streptococcus pneumoniae	1313	GCA_030127445.1		Complete Genome	1.0000	99.62	PRJDB14459		level		5	5	0
-comparator	GCF_033149375.1	Streptococcus pneumoniae	1313	GCA_030127445.1		Complete Genome	1.0000	99.62	PRJNA1019394		level		5	5	0
-focal	GCA_000026585.1	Streptococcus equi	1336	GCA_000026585.1	77	Complete Genome	1.0000	98.6	PRJEA30765				5	5	0
-comparator	GCF_015689395.1	Streptococcus equi	1336	GCA_000026585.1		Complete Genome	0.9978	99	PRJNA673199	reference genome	level		5	5	0
-comparator	GCF_015689435.1	Streptococcus equi	1336	GCA_000026585.1		Complete Genome	1.0000	99.37	PRJNA673199		level		5	5	0
-comparator	GCF_900474875.1	Streptococcus equi	1336	GCA_000026585.1		Complete Genome	1.0000	99.22	PRJEB6403		level		5	5	0
-comparator	GCF_000026605.1	Streptococcus equi	1336	GCA_000026585.1		Complete Genome	1.0000	98.75	PRJEA30767		level		5	5	0
-comparator	GCF_033037175.1	Streptococcus equi	1336	GCA_000026585.1		Complete Genome	1.0000	98.63	PRJNA1012558		level		5	5	0
-focal	GCA_000025045.1	Lactococcus lactis	1358	GCA_000025045.1	394	Complete Genome	0.9858	99.82	PRJNA41115				5	5	0
-comparator	GCF_003176835.1	Lactococcus lactis	1358	GCA_000025045.1		Complete Genome	0.9774	99.27	PRJNA445480	reference genome	level		5	5	0
-comparator	GCF_060588365.1	Lactococcus lactis	1358	GCA_000025045.1		Complete Genome	1.0000	99.88	PRJNA1512159		level		5	5	0
-comparator	GCF_023734735.1	Lactococcus lactis	1358	GCA_000025045.1		Complete Genome	1.0000	99.8	PRJDB12881		level		5	5	0
-comparator	GCF_030480465.1	Lactococcus lactis	1358	GCA_000025045.1		Complete Genome	1.0000	99.8	PRJNA991286		level		5	5	0
-comparator	GCF_044866795.1	Lactococcus lactis	1358	GCA_000025045.1		Complete Genome	1.0000	99.72	PRJNA1182036		level		5	5	0
-focal	GCA_000009045.1	Bacillus subtilis	1423	GCA_000009045.1	59	Complete Genome	1.0000	98.62	PRJNA76	reference genome			5	5	0
-comparator	GCF_000344745.1	Bacillus subtilis	1423	GCA_000009045.1		Complete Genome	1.0000	98.62	PRJNA82795		level		5	5	0
-comparator	GCF_000789275.1	Bacillus subtilis	1423	GCA_000009045.1		Complete Genome	1.0000	98.62	PRJNA268543		level		5	5	0
-comparator	GCF_001697265.1	Bacillus subtilis	1423	GCA_000009045.1		Complete Genome	1.0000	98.62	PRJNA302835		level		5	5	0
-comparator	GCF_041053155.1	Bacillus subtilis	1423	GCA_000009045.1		Complete Genome	1.0000	98.62	PRJNA1139084		level		5	5	0
-comparator	GCF_047120225.1	Bacillus subtilis	1423	GCA_000009045.1		Complete Genome	1.0000	98.62	PRJNA991986		level		5	5	0
-focal	GCA_000009205.2	Clostridium difficile	1496	GCA_000009205.2	103	Complete Genome	0.9982	98.93	PRJNA78				5	5	0
-focal	GCA_000210455.1	Clostridium difficile	1496	GCA_000210455.1	860	Complete Genome	1.0000	98.15	PRJNA42471				5	5	0
-comparator	GCF_018885085.1	Clostridioides difficile	1496	GCA_000009205.2;GCA_000210455.1		Complete Genome	0.9983	98.91	PRJNA734443	reference genome	level		5	5	0
-comparator	GCF_002945515.1	Clostridioides difficile	1496	GCA_000009205.2;GCA_000210455.1		Complete Genome	1.0000	98.96	PRJNA432093		level		5	5	0
-comparator	GCF_003313545.1	Clostridioides difficile	1496	GCA_000009205.2;GCA_000210455.1		Complete Genome	1.0000	98.96	PRJNA281716		level		5	5	0
-comparator	GCF_003313565.1	Clostridioides difficile	1496	GCA_000009205.2;GCA_000210455.1		Complete Genome	1.0000	98.96	PRJNA281731		level		5	5	0
-comparator	GCF_003313585.1	Clostridioides difficile	1496	GCA_000009205.2;GCA_000210455.1		Complete Genome	1.0000	98.96	PRJNA281732		level		5	5	0
-focal	GCA_000062885.1	Saccharopolyspora erythraea	1836	GCA_000062885.1	157	Complete Genome	1.0000	99.7	PRJEA18489	reference genome			5	3	2
-comparator	GCF_018141105.1	Saccharopolyspora erythraea	1836	GCA_000062885.1		Complete Genome	1.0000	100	PRJNA638749		level		5	3	2
-comparator	GCF_016859185.1	Saccharopolyspora erythraea	1836	GCA_000062885.1		Complete Genome	1.0000	99.5	PRJNA699044		level		5	3	2
-comparator	GCF_002564065.1	Saccharopolyspora erythraea	1836	GCA_000062885.1		Contig	1.0000	100	PRJNA323074		contiguity		5	3	2
-focal	GCA_000203835.1	Streptomyces coelicolor	1902	GCA_000203835.1	163	Complete Genome	0.9572	98.48	PRJNA242				5	5	0
-comparator	GCF_031192905.1	Streptomyces coelicolor	1902	GCA_000203835.1		Complete Genome	1.0000	100	PRJNA987829		level		5	5	0
-comparator	GCF_008931305.1	Streptomyces coelicolor	1902	GCA_000203835.1		Complete Genome	1.0000	99.62	PRJNA557658		level		5	5	0
-comparator	GCF_021654815.1	Streptomyces coelicolor	1902	GCA_000203835.1		Complete Genome	1.0000	99.57	PRJDB12707		level		5	5	0
-comparator	GCF_046245115.1	Streptomyces coelicolor	1902	GCA_000203835.1		Complete Genome	1.0000	99.43	PRJNA1186139		level		5	5	0
-comparator	GCF_047824265.1	Streptomyces coelicolor	1902	GCA_000203835.1		Complete Genome	0.9938	100	PRJNA774980		level		5	5	0
-focal	GCA_009664285.1	M. hominis	2098	GCA_009664285.1	1704;1705	Chromosome	0.9999	96.9	PRJNA493181				5	5	0
-focal	GCA_009664325.1	M. hominis	2098	GCA_009664325.1	1708;1709	Chromosome	0.9999	98.99	PRJNA493181				5	5	0
-comparator	GCF_000767725.1	Metamycoplasma hominis	2098	GCA_009664285.1;GCA_009664325.1		Complete Genome	1.0000	99.94	PRJNA264054	reference genome	level		5	5	0
-comparator	GCF_013367955.1	Metamycoplasma hominis	2098	GCA_009664285.1;GCA_009664325.1		Complete Genome	1.0000	99.94	PRJNA429440		level		5	5	0
-comparator	GCF_000947915.1	Metamycoplasma hominis	2098	GCA_009664285.1;GCA_009664325.1		Complete Genome	1.0000	99.88	PRJNA277034		level		5	5	0
-comparator	GCF_000085865.1	Metamycoplasma hominis	2098	GCA_009664285.1;GCA_009664325.1		Complete Genome	1.0000	99.77	PRJEA53147		level		5	5	0
-comparator	GCF_000759375.2	Metamycoplasma hominis	2098	GCA_009664285.1;GCA_009664325.1		Complete Genome	1.0000	99.77	PRJNA258573		level		5	5	0
-focal	GCA_000089865.1	Mycoplasma agalactiae	2110	GCA_000089865.1	225;226;69	Complete Genome	1.0000	96.12	PRJEA16096				5	1	4
-comparator	GCF_021384945.1	Mycoplasmopsis agalactiae	2110	GCA_000089865.1		Contig	0.8355	95.91	PRJNA717738		contiguity		5	1	4
-focal	GCA_000195995.1	Salmonella enterica	28901	GCA_000195995.1	288	Complete Genome	0.9368	97.98	PRJNA236				5	5	0
-comparator	GCF_000006945.2	Salmonella enterica	28901	GCA_000195995.1		Complete Genome	0.9810	99.71	PRJNA241	reference genome	level		5	5	0
-comparator	GCF_009729915.1	Salmonella enterica	28901	GCA_000195995.1		Complete Genome	1.0000	99.71	PRJNA231221		level		5	5	0
-comparator	GCF_024364905.1	Salmonella enterica	28901	GCA_000195995.1		Complete Genome	1.0000	99.71	PRJNA855361		level		5	5	0
-comparator	GCF_026801935.1	Salmonella enterica	28901	GCA_000195995.1		Complete Genome	1.0000	99.71	PRJNA903824		level		5	5	0
-comparator	GCF_041866875.1	Salmonella enterica	28901	GCA_000195995.1		Complete Genome	1.0000	99.71	PRJNA1150779		level		5	5	0
-focal	GCA_000007905.1	Helicobacter hepaticus	32025	GCA_000007905.1	242	Complete Genome	1.0000	99.07	PRJNA185	reference genome			5	0	5
-focal	GCA_001670765.2	R.anatipestifer RCAD0133	34085	GCA_001670765.2	1846	Complete Genome	1.0000	91.85	PRJNA308364				5	5	0
-comparator	GCF_000183155.1	Riemerella anatipestifer	34085	GCA_001670765.2		Complete Genome	1.0000	98.98	PRJNA41989	reference genome	level		5	5	0
-comparator	GCF_000331695.1	Riemerella anatipestifer	34085	GCA_001670765.2		Complete Genome	1.0000	99.03	PRJNA183917		level		5	5	0
-comparator	GCF_001077795.1	Riemerella anatipestifer	34085	GCA_001670765.2		Complete Genome	1.0000	99.03	PRJNA236054		level		5	5	0
-comparator	GCF_019802725.1	Riemerella anatipestifer	34085	GCA_001670765.2		Complete Genome	1.0000	99.03	PRJNA660554		level		5	5	0
-comparator	GCF_040498315.1	Riemerella anatipestifer	34085	GCA_001670765.2		Complete Genome	1.0000	99.03	PRJNA1127274		level		5	5	0
-focal	GCA_000185905.1	Mesorhizobium ciceri	39645	GCA_000185905.1	1096;1101;1106	Complete Genome	0.9364	98.31	PRJNA48991				5	2	3
-focal	GCA_001618825.1	Mesorhizobium ciceri	39645	GCA_001618825.1	1728	Complete Genome	0.9066	97.49	PRJNA317272				5	2	3
-comparator	GCF_001618845.1	Mesorhizobium ciceri	39645	GCA_000185905.1;GCA_001618825.1		Complete Genome	0.9195	96.69	PRJNA317273	reference genome	level		5	2	3
-comparator	GCF_024371385.1	Mesorhizobium ciceri	39645	GCA_000185905.1;GCA_001618825.1		Complete Genome	0.9341	98.64	PRJNA782313		level		5	2	3
-focal	GCA_000376645.1	Mannheimia haemolytica	75985	GCA_000376645.1	987	Complete Genome	1.0000	98.07	PRJNA196475				5	5	0
-comparator	GCF_002285575.1	Mannheimia haemolytica	75985	GCA_000376645.1		Complete Genome	0.9988	98.41	PRJNA172854	reference genome	level		5	5	0
-comparator	GCF_007964685.1	Mannheimia haemolytica	75985	GCA_000376645.1		Complete Genome	1.0000	98.36	PRJNA340884		level		5	5	0
-comparator	GCF_030370135.1	Mannheimia haemolytica	75985	GCA_000376645.1		Complete Genome	1.0000	98.33	PRJNA960937		level		5	5	0
-comparator	GCF_000963635.1	Mannheimia haemolytica	75985	GCA_000376645.1		Complete Genome	1.0000	98.26	PRJNA277374		level		5	5	0
-comparator	GCF_002285615.1	Mannheimia haemolytica	75985	GCA_000376645.1		Complete Genome	1.0000	98.23	PRJNA172854		level		5	5	0
-focal	GCA_000067205.1	Bordetella petrii	94624	GCA_000067205.1	219;220;221;222	Complete Genome	1.0000	99.89	PRJNA28135	reference genome			5	1	4
-comparator	GCF_017356245.1	Bordetella petrii	94624	GCA_000067205.1		Contig	0.7680	99.8	PRJNA708297		contiguity		5	1	4
-focal	GCA_001038675.1	Pectobacterium carotovorum	180957	GCA_001038675.1	1088	Contig	0.2250	97.66	PRJNA72121				5	5	0
-comparator	GCF_009873295.1	Pectobacterium brasiliense	180957	GCA_001038675.1		Complete Genome	1.0000	98.32	PRJNA599934	reference genome	level		5	5	0
-comparator	GCF_062052476.1	Pectobacterium brasiliense	180957	GCA_001038675.1		Complete Genome	1.0000	99.48	PRJNA1423221		level		5	5	0
-comparator	GCF_002068115.1	Pectobacterium brasiliense	180957	GCA_001038675.1		Complete Genome	1.0000	99.43	PRJNA379343		level		5	5	0
-comparator	GCF_003990515.2	Pectobacterium brasiliense	180957	GCA_001038675.1		Complete Genome	1.0000	99.33	PRJNA400696		level		5	5	0
-comparator	GCF_016944235.1	Pectobacterium brasiliense	180957	GCA_001038675.1		Complete Genome	1.0000	99.33	PRJNA649220		level		5	5	0
-focal	GCA_001190925.1	Azoarcus sp.	198107	GCA_001190925.1	1077	Complete Genome	1.0000	93.35	PRJNA275310				5	0	5
-focal	GCA_000145845.2	P. syringae	251701	GCA_000145845.2	1629	Complete Genome	0.9275	99.68	PRJNA33215				5	5	0
-comparator	GCF_000007805.1	Pseudomonas syringae	251701	GCA_000145845.2		Complete Genome	0.9784	99.36	PRJNA359	reference genome	level		5	5	0
-comparator	GCF_900235905.1	Pseudomonas syringae	251701	GCA_000145845.2		Complete Genome	1.0000	99.68	PRJEB23287		level		5	5	0
-comparator	GCF_009800225.1	Pseudomonas syringae	251701	GCA_000145845.2		Complete Genome	1.0000	99.36	PRJNA595961		level		5	5	0
-comparator	GCF_030252405.1	Pseudomonas syringae	251701	GCA_000145845.2		Complete Genome	0.9904	99.96	PRJNA979196		level		5	5	0
-comparator	GCF_016599655.1	Pseudomonas syringae	251701	GCA_000145845.2		Complete Genome	0.9891	100	PRJNA687493		level		5	5	0
-focal	GCA_003112715.1	Shewanella halifaxensis	271098	GCA_003112715.1	1863	Contig	0.5462	99.81	PRJDB6102				5	1	4
-comparator	GCF_000019185.1	Shewanella halifaxensis	271098	GCA_003112715.1		Complete Genome	1.0000	99.84	PRJNA20241	reference genome	level		5	1	4
-focal	GCA_000015185.1	Shewanella putrefaciens	351745	GCA_000015185.1	39	Complete Genome	1.0000	99.94	PRJNA13902				5	0	5
-focal	GCA_000012265.1	Pseudomonas fluorescens	380021	GCA_000012265.1	235	Complete Genome	1.0000	99.68	PRJNA327				5	5	0
-comparator	GCF_900560965.1	Pseudomonas protegens	380021	GCA_000012265.1		Complete Genome	1.0000	99.28	PRJEB28440	reference genome	level		5	5	0
-comparator	GCF_002006545.1	Pseudomonas protegens	380021	GCA_000012265.1		Complete Genome	1.0000	99.68	PRJNA301182		level		5	5	0
-comparator	GCF_002208745.2	Pseudomonas protegens	380021	GCA_000012265.1		Complete Genome	1.0000	99.68	PRJNA231221		level		5	5	0
-comparator	GCF_008330565.1	Pseudomonas protegens	380021	GCA_000012265.1		Complete Genome	1.0000	99.68	PRJNA401090		level		5	5	0
-comparator	GCF_009745915.1	Pseudomonas protegens	380021	GCA_000012265.1		Complete Genome	1.0000	99.68	PRJNA557545		level		5	5	0
-focal	GCA_900634615.1	Thiomonas sp.	554131	GCA_900634615.1	1575	Chromosome	0.1824	97.92	PRJEB29999				5	0	5
-focal	GCA_000214395.1	Delftia sp.	742013	GCA_000214395.1	438	Complete Genome	1.0000	99.8	PRJNA46303				5	0	5
-focal	GCA_001596175.2	Elizabethkingia anophelis	1117645	GCA_001596175.2	966	Complete Genome	1.0000	96.19	PRJNA315668				5	5	0
-comparator	GCF_002023665.2	Elizabethkingia anophelis	1117645	GCA_001596175.2		Complete Genome	1.0000	98.88	PRJNA301708	reference genome	level		5	5	0
-comparator	GCF_002310515.1	Elizabethkingia anophelis	1117645	GCA_001596175.2		Complete Genome	1.0000	98.88	PRJNA326741		level		5	5	0
-comparator	GCF_009810215.1	Elizabethkingia anophelis	1117645	GCA_001596175.2		Complete Genome	1.0000	97.88	PRJDB9120		level		5	5	0
-comparator	GCF_056135605.1	Elizabethkingia anophelis	1117645	GCA_001596175.2		Complete Genome	1.0000	97.67	PRJNA1313454		level		5	5	0
-comparator	GCF_028898485.1	Elizabethkingia anophelis	1117645	GCA_001596175.2		Complete Genome	1.0000	97.11	PRJNA812595		level		5	5	0
-focal	GCA_020024955.1	Proteus cibarius	1574161	GCA_020024955.1	1758	Complete Genome	0.9517	84.92	PRJNA723456				5	5	0
-comparator	GCF_011045835.1	Proteus terrae	1574161	GCA_020024955.1		Complete Genome	0.9578	86.78	PRJNA599040	reference genome	level	yes	5	5	0
-comparator	GCF_028335785.1	Proteus terrae	1574161	GCA_020024955.1		Complete Genome	1.0000	86.01	PRJNA895692		level	yes	5	5	0
-comparator	GCF_018223585.1	Proteus terrae	1574161	GCA_020024955.1		Complete Genome	1.0000	85.9	PRJNA724005		level	yes	5	5	0
-comparator	GCF_013171285.1	Proteus terrae	1574161	GCA_020024955.1		Complete Genome	1.0000	85.16	PRJNA625637		level	yes	5	5	0
-comparator	GCF_018286575.1	Proteus terrae	1574161	GCA_020024955.1		Complete Genome	1.0000	85.11	PRJNA724799		level	yes	5	5	0
-focal	GCA_002849775.1	Glaesserella sp.	2030797	GCA_002849775.1	1422	Complete Genome	0.9937	99.36	PRJNA397816				5	0	5
-focal	GCA_009761735.1	Mesorhizobium loti	2066070	GCA_009761735.1	75	Complete Genome	1.0000	99.74	PRJNA496338				5	5	0
-comparator	GCF_012913625.1	Mesorhizobium japonicum	2066070	GCA_009761735.1		Complete Genome	1.0000	99.74	PRJNA627051	reference genome	level		5	5	0
-comparator	GCF_012913645.1	Mesorhizobium japonicum	2066070	GCA_009761735.1		Complete Genome	1.0000	99.74	PRJNA627051		level		5	5	0
-comparator	GCF_000009625.1	Mesorhizobium japonicum	2066070	GCA_009761735.1		Complete Genome	0.9263	99.48	PRJNA18		level		5	5	0
-comparator	GCF_012972105.1	Mesorhizobium japonicum	2066070	GCA_009761735.1		Complete Genome	1.0000	99.74	PRJNA627051		level		5	5	0
-comparator	GCF_012972145.1	Mesorhizobium japonicum	2066070	GCA_009761735.1		Complete Genome	1.0000	99.74	PRJNA627051		level		5	5	0
-focal	GCA_004124235.1	Y. hibernica	2339259	GCA_004124235.1	1978	Complete Genome	0.9874	99.67	PRJNA491465	reference genome			5	1	4
-comparator	GCF_000597945.1	Yersinia hibernica	2339259	GCA_004124235.1		Complete Genome	0.9736	96.03	PRJNA233451		level		5	1	4
-focal	GCA_004345025.1	Rheinheimera sp.	2545632	GCA_004345025.1	1857	Complete Genome	1.0000	88.17	PRJNA525346				5	0	5
-focal	GCA_011058315.1	Chryseobacterium sp.	2713414	GCA_011058315.1	1625	Complete Genome	1.0000	95.55	PRJNA608622				5	0	5
-focal	GCA_000017205.1	Pseudomonas aeruginosa	2994495	GCA_000017205.1	201	Complete Genome	1.0000	99.63	PRJNA16720				5	5	0
-comparator	GCF_003025345.2	Pseudomonas paraeruginosa	2994495	GCA_000017205.1		Complete Genome	0.9924	99.01	PRJNA381281	reference genome	level		5	5	0
-comparator	GCF_025908315.1	Pseudomonas paraeruginosa	2994495	GCA_000017205.1		Complete Genome	1.0000	98.59	PRJNA884324		level		5	5	0
-comparator	GCF_006971785.1	Pseudomonas paraeruginosa	2994495	GCA_000017205.1		Complete Genome	0.9724	99.63	PRJNA397126		level		5	5	0
-comparator	GCF_002968755.1	Pseudomonas paraeruginosa	2994495	GCA_000017205.1		Complete Genome	0.9088	99.95	PRJNA316321		level		5	5	0
-comparator	GCF_003073695.1	Pseudomonas paraeruginosa	2994495	GCA_000017205.1		Complete Genome	0.9088	98.7	PRJNA316321		level		5	5	0
+role	accession	species	species_taxid	focal_accession	iceberg_ids	assembly_level	contiguity	checkm_completeness	bioproject	refseq_category	admitted_by	completeness_waived	rank_used	genus	genus_species_count	n_requested	n_obtained	shortfall
+focal	GCA_000010525.1	Azorhizobium caulinodans	7	GCA_000010525.1	942	Complete Genome	1.0000	97.39	PRJDA19267	reference genome						5	0	5
+focal	GCA_000021465.1	Helicobacter pylori	210	GCA_000021465.1	396	Complete Genome	0.9939	96.98	PRJNA32291							5	5	0
+comparator	GCF_003050665.1	Helicobacter pylori	210	GCA_000021465.1		Complete Genome	1.0000	98.16	PRJNA231221	reference genome	level		species			5	5	0
+comparator	GCF_900119955.1	Helicobacter pylori	210	GCA_000021465.1		Complete Genome	1.0000	99.51	PRJEB17945		level		species			5	5	0
+comparator	GCF_017821635.1	Helicobacter pylori	210	GCA_000021465.1		Complete Genome	1.0000	99.5	PRJNA715181		level		species			5	5	0
+comparator	GCF_016757595.1	Helicobacter pylori	210	GCA_000021465.1		Complete Genome	1.0000	99.38	PRJNA625094		level		species			5	5	0
+comparator	GCF_019974055.1	Helicobacter pylori	210	GCA_000021465.1		Complete Genome	1.0000	99.38	PRJDB11956		level		species			5	5	0
+focal	GCA_000014625.1	Pseudomonas aeruginosa	287	GCA_000014625.1	175;175;332;384	Complete Genome	1.0000	99.39	PRJNA386							5	5	0
+focal	GCA_000026645.1	Pseudomonas aeruginosa	287	GCA_000026645.1	52	Complete Genome	1.0000	99.82	PRJEA31101							5	5	0
+focal	GCA_000168335.1	Pseudomonas aeruginosa	287	GCA_000168335.1	179	Complete Genome	1.0000	99.39	PRJNA16851							5	5	0
+focal	GCA_003665495.1	Pseudomonas aeruginosa	287	GCA_003665495.1	1996	Chromosome	0.0416	99.39	PRJNA475459							5	5	0
+focal	GCA_004102665.1	Pseudomonas aeruginosa	287	GCA_004102665.1	1744;1744	Complete Genome	1.0000	99.82	PRJNA489238							5	5	0
+focal	GCA_016134915.1	Pseudomonas aeruginosa	287	GCA_016134915.1	2002	Complete Genome	1.0000	98.12	PRJNA638052							5	5	0
+comparator	GCF_000006765.1	Pseudomonas aeruginosa	287	GCA_000014625.1;GCA_000026645.1;GCA_000168335.1;GCA_003665495.1;GCA_004102665.1;GCA_016134915.1		Complete Genome	1.0000	99.61	PRJNA331	reference genome	level		species			5	5	0
+comparator	GCF_001045685.1	Pseudomonas aeruginosa	287	GCA_000014625.1;GCA_000026645.1;GCA_000168335.1;GCA_003665495.1;GCA_004102665.1;GCA_016134915.1		Complete Genome	1.0000	99.82	PRJNA285827		level		species			5	5	0
+comparator	GCF_009676765.1	Pseudomonas aeruginosa	287	GCA_000014625.1;GCA_000026645.1;GCA_000168335.1;GCA_003665495.1;GCA_004102665.1;GCA_016134915.1		Complete Genome	1.0000	99.82	PRJNA589136		level		species			5	5	0
+comparator	GCF_009676785.1	Pseudomonas aeruginosa	287	GCA_000014625.1;GCA_000026645.1;GCA_000168335.1;GCA_003665495.1;GCA_004102665.1;GCA_016134915.1		Complete Genome	1.0000	99.79	PRJNA589137		level		species			5	5	0
+comparator	GCF_016864415.1	Pseudomonas aeruginosa	287	GCA_000014625.1;GCA_000026645.1;GCA_000168335.1;GCA_003665495.1;GCA_004102665.1;GCA_016134915.1		Complete Genome	1.0000	99.77	PRJNA328898		level		species			5	5	0
+focal	GCA_003008495.1	Pseudomonas stutzeri	316	GCA_003008495.1	1580	Complete Genome	1.0000	99.44	PRJNA437196							5	5	0
+comparator	GCF_019704535.1	Stutzerimonas stutzeri	316	GCA_003008495.1		Complete Genome	1.0000	99.56	PRJDB11796	reference genome	level		species			5	5	0
+comparator	GCF_015291885.1	Stutzerimonas stutzeri	316	GCA_003008495.1		Complete Genome	1.0000	99.81	PRJNA522963		level		species			5	5	0
+comparator	GCF_016028655.1	Stutzerimonas stutzeri	316	GCA_003008495.1		Complete Genome	1.0000	99.81	PRJNA231221		level		species			5	5	0
+comparator	GCF_019203165.1	Stutzerimonas stutzeri	316	GCA_003008495.1		Complete Genome	1.0000	99.81	PRJNA741826		level		species			5	5	0
+comparator	GCF_038500045.1	Stutzerimonas stutzeri	316	GCA_003008495.1		Complete Genome	1.0000	99.81	PRJNA1101843		level		species			5	5	0
+focal	GCA_000012245.1	Pseudomonas syringae	317	GCA_000012245.1	1812	Complete Genome	1.0000	99.65	PRJNA323							5	5	0
+focal	GCA_000344355.2	Pseudomonas syringae	317	GCA_000344355.2	1827;1839	Complete Genome	0.9888	98.22	PRJNA74965							5	5	0
+focal	GCA_000344475.3	Pseudomonas syringae	317	GCA_000344475.3	1831;1833;1834;1835	Complete Genome	0.9892	98.24	PRJNA76165							5	5	0
+focal	GCA_000452445.3	Pseudomonas syringae	317	GCA_000452445.3	1822	Complete Genome	0.9741	99.41	PRJNA211606							5	5	0
+focal	GCA_000452565.3	Pseudomonas syringae	317	GCA_000452565.3	1832	Complete Genome	1.0000	99.53	PRJNA211415							5	5	0
+focal	GCA_000452705.3	Pseudomonas syringae	317	GCA_000452705.3	1823	Complete Genome	0.9908	98.35	PRJNA211401							5	5	0
+focal	GCA_000648735.3	Pseudomonas syringae	317	GCA_000648735.3	1825;1837	Complete Genome	0.9888	98.22	PRJNA71845							5	5	0
+focal	GCA_000988395.1	Pseudomonas syringae	317	GCA_000988395.1	1821	Complete Genome	0.9912	99.03	PRJNA198196							5	5	0
+focal	GCA_001913215.1	Pseudomonas syringae	317	GCA_001913215.1	1829;1836;1841;1842	Complete Genome	0.9887	98.22	PRJNA339321							5	5	0
+focal	GCA_001913235.1	Pseudomonas syringae	317	GCA_001913235.1	1817;1826;1838	Complete Genome	0.9805	98.22	PRJNA339322							5	5	0
+focal	GCA_002024285.1	Pseudomonas syringae	317	GCA_002024285.1	1815;1828;1840	Complete Genome	0.9888	98.22	PRJNA374400							5	5	0
+focal	GCA_002024305.1	Pseudomonas syringae	317	GCA_002024305.1	1814;1816;1824	Complete Genome	0.9888	98.22	PRJNA374400							5	5	0
+focal	GCA_002763655.1	Pseudomonas syringae	317	GCA_002763655.1	1813;1843	Complete Genome	0.9796	98.67	PRJNA416853							5	5	0
+focal	GCA_003665415.1	Pseudomonas syringae	317	GCA_003665415.1	1818;1830	Complete Genome	0.9882	98.62	PRJNA495613							5	5	0
+focal	GCA_900235815.1	Pseudomonas syringae	317	GCA_900235815.1	1820	Complete Genome	0.9427	99.52	PRJEB23287							5	5	0
+focal	GCA_900235885.1	Pseudomonas syringae	317	GCA_900235885.1	1819	Complete Genome	0.9500	96.06	PRJEB23287							5	5	0
+comparator	GCF_018394375.1	Pseudomonas syringae	317	GCA_000012245.1;GCA_000344355.2;GCA_000344475.3;GCA_000452445.3;GCA_000452565.3;GCA_000452705.3;GCA_000648735.3;GCA_000988395.1;GCA_001913215.1;GCA_001913235.1;GCA_002024285.1;GCA_002024305.1;GCA_002763655.1;GCA_003665415.1;GCA_900235815.1;GCA_900235885.1		Complete Genome	0.9931	99.73	PRJNA728054	reference genome	level		species			5	5	0
+comparator	GCF_056155825.1	Pseudomonas syringae	317	GCA_000012245.1;GCA_000344355.2;GCA_000344475.3;GCA_000452445.3;GCA_000452565.3;GCA_000452705.3;GCA_000648735.3;GCA_000988395.1;GCA_001913215.1;GCA_001913235.1;GCA_002024285.1;GCA_002024305.1;GCA_002763655.1;GCA_003665415.1;GCA_900235815.1;GCA_900235885.1		Complete Genome	1.0000	99.73	PRJNA1321359		level		species			5	5	0
+comparator	GCF_000452585.2	Pseudomonas syringae	317	GCA_000012245.1;GCA_000344355.2;GCA_000344475.3;GCA_000452445.3;GCA_000452565.3;GCA_000452705.3;GCA_000648735.3;GCA_000988395.1;GCA_001913215.1;GCA_001913235.1;GCA_002024285.1;GCA_002024305.1;GCA_002763655.1;GCA_003665415.1;GCA_900235815.1;GCA_900235885.1		Complete Genome	1.0000	99.7	PRJNA211412		level		species			5	5	0
+comparator	GCF_015680915.2	Pseudomonas syringae	317	GCA_000012245.1;GCA_000344355.2;GCA_000344475.3;GCA_000452445.3;GCA_000452565.3;GCA_000452705.3;GCA_000648735.3;GCA_000988395.1;GCA_001913215.1;GCA_001913235.1;GCA_002024285.1;GCA_002024305.1;GCA_002763655.1;GCA_003665415.1;GCA_900235815.1;GCA_900235885.1		Complete Genome	1.0000	99.7	PRJNA167409		level		species			5	5	0
+comparator	GCF_018388525.1	Pseudomonas syringae	317	GCA_000012245.1;GCA_000344355.2;GCA_000344475.3;GCA_000452445.3;GCA_000452565.3;GCA_000452705.3;GCA_000648735.3;GCA_000988395.1;GCA_001913215.1;GCA_001913235.1;GCA_002024285.1;GCA_002024305.1;GCA_002763655.1;GCA_003665415.1;GCA_900235815.1;GCA_900235885.1		Complete Genome	1.0000	99.7	PRJNA728054		level		species			5	5	0
+focal	GCA_001676765.1	Mesorhizobium loti	381	GCA_001676765.1	1098;1103;1108	Complete Genome	0.9366	99.5	PRJNA325064							5	2	3
+comparator	GCF_013170845.1	Mesorhizobium loti	381	GCA_001676765.1		Complete Genome	1.0000	98.89	PRJNA496338		level		species			5	2	3
+comparator	GCF_013170705.1	Mesorhizobium loti	381	GCA_001676765.1		Complete Genome	1.0000	96.77	PRJNA496338		level		species			5	2	3
+focal	GCA_000092545.1	Legionella pneumophila	446	GCA_000092545.1	1079;1091	Complete Genome	1.0000	98.39	PRJNA17491							5	5	0
+comparator	GCF_001941585.1	Legionella pneumophila	446	GCA_000092545.1		Complete Genome	1.0000	99.4	PRJNA292755	reference genome	level		species			5	5	0
+comparator	GCF_000008485.1	Legionella pneumophila	446	GCA_000092545.1		Complete Genome	1.0000	99.4	PRJNA22		level		species			5	5	0
+comparator	GCF_001752745.1	Legionella pneumophila	446	GCA_000092545.1		Complete Genome	1.0000	99.4	PRJNA323476		level		species			5	5	0
+comparator	GCF_006364635.1	Legionella pneumophila	446	GCA_000092545.1		Complete Genome	1.0000	99.4	PRJNA231221		level		species			5	5	0
+comparator	GCF_009664815.1	Legionella pneumophila	446	GCA_000092545.1		Complete Genome	1.0000	99.4	PRJNA556438		level		species			5	5	0
+focal	GCA_000173875.1	N. mucosa	488	GCA_000173875.1	2009	Contig	0.0427	98.77	PRJNA30477							5	5	0
+comparator	GCF_002073715.2	Neisseria mucosa	488	GCA_000173875.1		Complete Genome	1.0000	99.83	PRJNA231221		level		species			5	5	0
+comparator	GCF_055391185.1	Neisseria mucosa	488	GCA_000173875.1		Complete Genome	1.0000	99.59	PRJDB20694		level		species			5	5	0
+comparator	GCF_052161875.1	Neisseria mucosa	488	GCA_000173875.1		Complete Genome	1.0000	99.39	PRJNA1280957		level		species			5	5	0
+comparator	GCF_900454435.1	Neisseria mucosa	488	GCA_000173875.1		Contig	0.7098	99.43	PRJEB6403		contiguity		species			5	5	0
+comparator	GCF_013267835.1	Neisseria mucosa	488	GCA_000173875.1		Complete Genome	1.0000	99.04	PRJNA231221		level		species			5	5	0
+focal	GCA_002197345.1	Enterobacter sp.	550	GCA_002197345.1	1995	Complete Genome	1.0000	97.58	PRJNA387717							5	5	0
+comparator	GCF_905331265.2	Enterobacter cloacae	550	GCA_002197345.1		Complete Genome	0.9728	99.35	PRJEB42440	reference genome	level		species			5	5	0
+comparator	GCF_016864115.1	Enterobacter cloacae	550	GCA_002197345.1		Complete Genome	1.0000	99.3	PRJNA576640		level		species			5	5	0
+comparator	GCF_040834085.1	Enterobacter cloacae	550	GCA_002197345.1		Complete Genome	1.0000	99.24	PRJNA1134078		level		species			5	5	0
+comparator	GCF_000235765.1	Enterobacter cloacae	550	GCA_002197345.1		Complete Genome	1.0000	99.2	PRJNA74737		level		species			5	5	0
+comparator	GCF_058355435.1	Enterobacter cloacae	550	GCA_002197345.1		Complete Genome	1.0000	99	PRJNA1477309		level		species			5	5	0
+focal	GCA_000009885.1	Klebsiella pneumoniae	573	GCA_000009885.1	126	Complete Genome	0.9590	98.58	PRJDA21069							5	5	0
+comparator	GCF_000240185.1	Klebsiella pneumoniae	573	GCA_000009885.1		Complete Genome	0.9387	97.27	PRJNA78789	reference genome	level		species			5	5	0
+comparator	GCF_029026865.1	Klebsiella pneumoniae	573	GCA_000009885.1		Complete Genome	1.0000	98.59	PRJNA691968		level		species			5	5	0
+comparator	GCF_011045595.1	Klebsiella pneumoniae	573	GCA_000009885.1		Complete Genome	1.0000	98.46	PRJNA559783		level		species			5	5	0
+comparator	GCF_062114076.1	Klebsiella pneumoniae	573	GCA_000009885.1		Complete Genome	1.0000	98.41	PRJNA1468162		level		species			5	5	0
+comparator	GCF_020911805.1	Klebsiella pneumoniae	573	GCA_000009885.1		Complete Genome	1.0000	98.27	PRJNA778913		level		species			5	5	0
+focal	GCA_000069965.1	Proteus mirabilis	584	GCA_000069965.1	375;40	Complete Genome	0.9911	99.18	PRJNA12624	reference genome						5	5	0
+focal	GCA_014931585.1	Proteus mirabilis	584	GCA_014931585.1	1779	Complete Genome	1.0000	92.85	PRJNA601609							5	5	0
+comparator	GCF_050211395.1	Proteus mirabilis	584	GCA_000069965.1;GCA_014931585.1		Complete Genome	1.0000	97.23	PRJNA1256243		level		species			5	5	0
+comparator	GCF_013357585.1	Proteus mirabilis	584	GCA_000069965.1;GCA_014931585.1		Complete Genome	1.0000	97.07	PRJNA633229		level		species			5	5	0
+comparator	GCF_002055685.1	Proteus mirabilis	584	GCA_000069965.1;GCA_014931585.1		Complete Genome	1.0000	96.94	PRJNA292904		level		species			5	5	0
+comparator	GCF_001640985.1	Proteus mirabilis	584	GCA_000069965.1;GCA_014931585.1		Complete Genome	1.0000	96.8	PRJNA318385		level		species			5	5	0
+comparator	GCF_039566985.1	Proteus mirabilis	584	GCA_000069965.1;GCA_014931585.1		Complete Genome	1.0000	96.62	PRJNA982542		level		species			5	5	0
+focal	GCA_000022585.1	Vibrio cholerae	666	GCA_000022585.1	16	Complete Genome	0.7435	99.34	PRJNA33555							5	5	0
+comparator	GCF_008369605.1	Vibrio cholerae	666	GCA_000022585.1		Complete Genome	0.7125	99.52	PRJNA560225	reference genome	level		species			5	5	0
+comparator	GCF_003574155.1	Vibrio cholerae	666	GCA_000022585.1		Complete Genome	1.0000	99.56	PRJDB7008		level		species			5	5	0
+comparator	GCF_055389885.1	Vibrio cholerae	666	GCA_000022585.1		Complete Genome	1.0000	99.32	PRJDB18651		level		species			5	5	0
+comparator	GCF_000969235.1	Vibrio cholerae	666	GCA_000022585.1		Complete Genome	1.0000	98.93	PRJNA188525		level		species			5	5	0
+comparator	GCF_000969265.1	Vibrio cholerae	666	GCA_000022585.1		Complete Genome	1.0000	97.77	PRJNA188527		level		species			5	5	0
+focal	GCA_000009745.1	Vibrio vulnificus	672	GCA_000009745.1	181_IME	Complete Genome	0.6377	99.31	PRJNA1430							5	5	0
+comparator	GCF_002224265.1	Vibrio vulnificus	672	GCA_000009745.1		Complete Genome	0.6523	98.22	PRJNA295776	reference genome	level		species			5	5	0
+comparator	GCF_046581405.1	Vibrio vulnificus	672	GCA_000009745.1		Complete Genome	0.9757	99.16	PRJNA553648		level		species			5	5	0
+comparator	GCF_009764115.1	Vibrio vulnificus	672	GCA_000009745.1		Complete Genome	0.6644	97.54	PRJNA266293		level		species			5	5	0
+comparator	GCF_056820805.1	Vibrio vulnificus	672	GCA_000009745.1		Complete Genome	0.6582	97.61	PRJNA1451777		level		species			5	5	0
+comparator	GCF_002215135.1	Vibrio vulnificus	672	GCA_000009745.1		Complete Genome	0.6574	97.14	PRJNA312018		level		species			5	5	0
+focal	GCA_008085875.1	H. somni	731	GCA_008085875.1	1716	Complete Genome	1.0000	93.53	PRJNA560604							5	5	0
+comparator	GCF_000019405.1	Histophilus somni	731	GCA_008085875.1		Complete Genome	1.0000	99.8	PRJNA388	reference genome	level		species			5	5	0
+comparator	GCF_040008275.1	Histophilus somni	731	GCA_008085875.1		Complete Genome	1.0000	97.8	PRJNA1109370		level		species			5	5	0
+comparator	GCF_049545085.1	Histophilus somni	731	GCA_008085875.1		Complete Genome	1.0000	95.31	PRJNA1246242		level		species			5	5	0
+comparator	GCF_059429435.1	Histophilus somni	731	GCA_008085875.1		Complete Genome	1.0000	95.31	PRJNA1460786		level		species			5	5	0
+comparator	GCF_059429475.1	Histophilus somni	731	GCA_008085875.1		Complete Genome	1.0000	95.15	PRJNA1460786		level		species			5	5	0
+focal	GCA_013285285.1	Glaesserella parasuis	738	GCA_013285285.1	1713	Complete Genome	0.9803	92.6	PRJNA635533							5	5	0
+focal	GCA_016845695.1	Glaesserella parasuis	738	GCA_016845695.1	1692	Complete Genome	0.9845	92.98	PRJNA698302							5	5	0
+comparator	GCF_009831435.1	Glaesserella parasuis	738	GCA_013285285.1;GCA_016845695.1		Complete Genome	1.0000	97.88	PRJNA432467		level		species			5	5	0
+comparator	GCF_000021885.1	Glaesserella parasuis	738	GCA_013285285.1;GCA_016845695.1		Complete Genome	1.0000	97.38	PRJNA31099		level		species			5	5	0
+comparator	GCF_058061885.1	Glaesserella parasuis	738	GCA_013285285.1;GCA_016845695.1		Complete Genome	1.0000	96.6	PRJNA1472905		level		species			5	5	0
+comparator	GCF_003288155.1	Glaesserella parasuis	738	GCA_013285285.1;GCA_016845695.1		Complete Genome	1.0000	96.56	PRJNA413741		level		species			5	5	0
+comparator	GCF_013373555.1	Glaesserella parasuis	738	GCA_013285285.1;GCA_016845695.1		Complete Genome	1.0000	95.68	PRJNA551876		level		species			5	5	0
+focal	GCA_000234745.1	Pasteurella multocida	747	GCA_000234745.1	440	Complete Genome	1.0000	97.51	PRJNA70829							5	5	0
+comparator	GCF_002073255.2	Pasteurella multocida	747	GCA_000234745.1		Complete Genome	0.9984	98.52	PRJNA231221	reference genome	level		species			5	5	0
+comparator	GCF_032598635.1	Pasteurella multocida	747	GCA_000234745.1		Complete Genome	1.0000	99.03	PRJNA648681		level		species			5	5	0
+comparator	GCF_023572905.1	Pasteurella multocida	747	GCA_000234745.1		Complete Genome	1.0000	98.99	PRJNA839711		level		species			5	5	0
+comparator	GCF_050157095.1	Pasteurella multocida	747	GCA_000234745.1		Complete Genome	1.0000	98.98	PRJNA1246242		level		species			5	5	0
+comparator	GCF_061150205.1	Pasteurella multocida	747	GCA_000234745.1		Complete Genome	1.0000	98.98	PRJNA1509033		level		species			5	5	0
+focal	GCA_000025985.1	Bacteroides fragilis	817	GCA_000025985.1	152	Complete Genome	0.9930	99	PRJNA46	reference genome						5	5	0
+comparator	GCF_030294885.1	Bacteroides fragilis	817	GCA_000025985.1		Complete Genome	1.0000	99.39	PRJNA910954		level		species			5	5	0
+comparator	GCF_040687825.1	Bacteroides fragilis	817	GCA_000025985.1		Complete Genome	1.0000	99.39	PRJNA982086		level		species			5	5	0
+comparator	GCF_028743275.1	Bacteroides fragilis	817	GCA_000025985.1		Complete Genome	1.0000	99.23	PRJNA933627		level		species			5	5	0
+comparator	GCF_062023761.1	Bacteroides fragilis	817	GCA_000025985.1		Complete Genome	1.0000	99.23	PRJNA1534179		level		species			5	5	0
+comparator	GCF_023702735.1	Bacteroides fragilis	817	GCA_000025985.1		Complete Genome	1.0000	99.11	PRJNA845095		level		species			5	5	0
+focal	GCA_000009665.1	Staphylococcus aureus	1280	GCA_000009665.1	224	Complete Genome	0.9914	98.01	PRJNA263							5	5	0
+comparator	GCF_000013425.1	Staphylococcus aureus	1280	GCA_000009665.1		Complete Genome	1.0000	97.59	PRJNA237	reference genome	level		species			5	5	0
+comparator	GCF_003264775.1	Staphylococcus aureus	1280	GCA_000009665.1		Complete Genome	1.0000	98.83	PRJNA438470		level		species			5	5	0
+comparator	GCF_003264815.1	Staphylococcus aureus	1280	GCA_000009665.1		Complete Genome	1.0000	98.77	PRJNA438472		level		species			5	5	0
+comparator	GCF_045862735.1	Staphylococcus aureus	1280	GCA_000009665.1		Complete Genome	1.0000	98.77	PRJDB12301		level		species			5	5	0
+comparator	GCF_002097595.2	Staphylococcus aureus	1280	GCA_000009665.1		Complete Genome	1.0000	98.71	PRJNA319679		level		species			5	5	0
+focal	GCA_902858935.1	Streptococcus salivarius	1304	GCA_902858935.1	456_IME	Scaffold	0.2015	98.7	PRJEB37539							5	5	0
+comparator	GCF_000253315.1	Streptococcus salivarius	1304	GCA_902858935.1		Complete Genome	1.0000	99.45	PRJEA67171	reference genome	level		species			5	5	0
+comparator	GCF_000305335.2	Streptococcus salivarius	1304	GCA_902858935.1		Complete Genome	1.0000	99.1	PRJNA68129		level		species			5	5	0
+comparator	GCF_055536855.1	Streptococcus salivarius	1304	GCA_902858935.1		Complete Genome	1.0000	98.85	PRJNA1219549		level		species			5	5	0
+comparator	GCF_046531615.1	Streptococcus salivarius	1304	GCA_902858935.1		Complete Genome	1.0000	98.56	PRJNA1078527		level		species			5	5	0
+comparator	GCF_046531525.1	Streptococcus salivarius	1304	GCA_902858935.1		Complete Genome	1.0000	98.53	PRJNA1078520		level		species			5	5	0
+focal	GCA_000014305.1	Streptococcus suis	1307	GCA_000014305.1	311	Complete Genome	1.0000	88.18	PRJNA17153							5	5	0
+focal	GCA_001610935.1	Streptococcus suis	1307	GCA_001610935.1	1884	Complete Genome	1.0000	98.32	PRJNA295196							5	5	0
+comparator	GCF_000026745.1	Streptococcus suis	1307	GCA_000014305.1;GCA_001610935.1		Complete Genome	0.9887	99.88	PRJEA32237	reference genome	level		species			5	5	0
+comparator	GCF_900475585.1	Streptococcus suis	1307	GCA_000014305.1;GCA_001610935.1		Complete Genome	1.0000	99.88	PRJEB6403		level		species			5	5	0
+comparator	GCF_037940715.1	Streptococcus suis	1307	GCA_000014305.1;GCA_001610935.1		Complete Genome	1.0000	99.24	PRJNA1081811		level		species			5	5	0
+comparator	GCF_024583075.1	Streptococcus suis	1307	GCA_000014305.1;GCA_001610935.1		Complete Genome	1.0000	99.2	PRJNA855487		level		species			5	5	0
+comparator	GCF_055686225.1	Streptococcus suis	1307	GCA_000014305.1;GCA_001610935.1		Complete Genome	1.0000	99.17	PRJNA1378434		level		species			5	5	0
+focal	GCA_000007465.2	Streptococcus mutans	1309	GCA_000007465.2	395	Complete Genome	1.0000	99.47	PRJNA333							5	5	0
+comparator	GCF_019048645.1	Streptococcus mutans	1309	GCA_000007465.2		Complete Genome	1.0000	99.57	PRJNA231221	reference genome	level		species			5	5	0
+comparator	GCF_006739205.1	Streptococcus mutans	1309	GCA_000007465.2		Complete Genome	1.0000	99.57	PRJDB8042		level		species			5	5	0
+comparator	GCF_900475095.1	Streptococcus mutans	1309	GCA_000007465.2		Complete Genome	1.0000	99.57	PRJEB6403		level		species			5	5	0
+comparator	GCF_000817065.1	Streptococcus mutans	1309	GCA_000007465.2		Complete Genome	1.0000	99.47	PRJNA231968		level		species			5	5	0
+comparator	GCF_000091645.1	Streptococcus mutans	1309	GCA_000007465.2		Complete Genome	1.0000	99.45	PRJDA28997		level		species			5	5	0
+focal	GCA_000007265.1	Streptococcus agalactiae	1311	GCA_000007265.1	377	Complete Genome	1.0000	99.55	PRJNA330							5	5	0
+focal	GCA_000196055.1	Streptococcus agalactiae	1311	GCA_000196055.1	159;160	Complete Genome	1.0000	99.04	PRJNA334							5	5	0
+focal	GCA_002025025.1	Streptococcus agalactiae	1311	GCA_002025025.1	791	Complete Genome	1.0000	98.52	PRJNA374480							5	5	0
+comparator	GCF_949788565.1	Streptococcus agalactiae	1311	GCA_000007265.1;GCA_000196055.1;GCA_002025025.1		Complete Genome	0.9985	98.33	PRJEB45565	reference genome	level		species			5	5	0
+comparator	GCF_002289205.1	Streptococcus agalactiae	1311	GCA_000007265.1;GCA_000196055.1;GCA_002025025.1		Complete Genome	1.0000	99.55	PRJNA395243		level		species			5	5	0
+comparator	GCF_900155855.1	Streptococcus agalactiae	1311	GCA_000007265.1;GCA_000196055.1;GCA_002025025.1		Complete Genome	1.0000	99.55	PRJEB18603		level		species			5	5	0
+comparator	GCF_001448985.1	Streptococcus agalactiae	1311	GCA_000007265.1;GCA_000196055.1;GCA_002025025.1		Complete Genome	1.0000	99.53	PRJNA296923		level		species			5	5	0
+comparator	GCF_001712835.1	Streptococcus agalactiae	1311	GCA_000007265.1;GCA_000196055.1;GCA_002025025.1		Complete Genome	1.0000	99.53	PRJNA293858		level		species			5	5	0
+focal	GCA_030127445.1	Streptococcus pneumoniae	1313	GCA_030127445.1	613_IME	Complete Genome	1.0000	98.38	PRJNA886703							5	5	0
+comparator	GCF_001457635.1	Streptococcus pneumoniae	1313	GCA_030127445.1		Complete Genome	1.0000	98.4	PRJEB6403	reference genome	level		species			5	5	0
+comparator	GCF_022070005.1	Streptococcus pneumoniae	1313	GCA_030127445.1		Complete Genome	1.0000	99.78	PRJNA514780		level		species			5	5	0
+comparator	GCF_022558605.1	Streptococcus pneumoniae	1313	GCA_030127445.1		Complete Genome	1.0000	99.76	PRJNA656385		level		species			5	5	0
+comparator	GCF_033096385.1	Streptococcus pneumoniae	1313	GCA_030127445.1		Complete Genome	1.0000	99.62	PRJDB14459		level		species			5	5	0
+comparator	GCF_033149375.1	Streptococcus pneumoniae	1313	GCA_030127445.1		Complete Genome	1.0000	99.62	PRJNA1019394		level		species			5	5	0
+focal	GCA_000026585.1	Streptococcus equi	1336	GCA_000026585.1	77	Complete Genome	1.0000	98.6	PRJEA30765							5	5	0
+comparator	GCF_015689395.1	Streptococcus equi	1336	GCA_000026585.1		Complete Genome	0.9978	99	PRJNA673199	reference genome	level		species			5	5	0
+comparator	GCF_015689435.1	Streptococcus equi	1336	GCA_000026585.1		Complete Genome	1.0000	99.37	PRJNA673199		level		species			5	5	0
+comparator	GCF_900474875.1	Streptococcus equi	1336	GCA_000026585.1		Complete Genome	1.0000	99.22	PRJEB6403		level		species			5	5	0
+comparator	GCF_000026605.1	Streptococcus equi	1336	GCA_000026585.1		Complete Genome	1.0000	98.75	PRJEA30767		level		species			5	5	0
+comparator	GCF_033037175.1	Streptococcus equi	1336	GCA_000026585.1		Complete Genome	1.0000	98.63	PRJNA1012558		level		species			5	5	0
+focal	GCA_000025045.1	Lactococcus lactis	1358	GCA_000025045.1	394	Complete Genome	0.9858	99.82	PRJNA41115							5	5	0
+comparator	GCF_003176835.1	Lactococcus lactis	1358	GCA_000025045.1		Complete Genome	0.9774	99.27	PRJNA445480	reference genome	level		species			5	5	0
+comparator	GCF_060588365.1	Lactococcus lactis	1358	GCA_000025045.1		Complete Genome	1.0000	99.88	PRJNA1512159		level		species			5	5	0
+comparator	GCF_023734735.1	Lactococcus lactis	1358	GCA_000025045.1		Complete Genome	1.0000	99.8	PRJDB12881		level		species			5	5	0
+comparator	GCF_030480465.1	Lactococcus lactis	1358	GCA_000025045.1		Complete Genome	1.0000	99.8	PRJNA991286		level		species			5	5	0
+comparator	GCF_044866795.1	Lactococcus lactis	1358	GCA_000025045.1		Complete Genome	1.0000	99.72	PRJNA1182036		level		species			5	5	0
+focal	GCA_000009045.1	Bacillus subtilis	1423	GCA_000009045.1	59	Complete Genome	1.0000	98.62	PRJNA76	reference genome						5	5	0
+comparator	GCF_000344745.1	Bacillus subtilis	1423	GCA_000009045.1		Complete Genome	1.0000	98.62	PRJNA82795		level		species			5	5	0
+comparator	GCF_000789275.1	Bacillus subtilis	1423	GCA_000009045.1		Complete Genome	1.0000	98.62	PRJNA268543		level		species			5	5	0
+comparator	GCF_001697265.1	Bacillus subtilis	1423	GCA_000009045.1		Complete Genome	1.0000	98.62	PRJNA302835		level		species			5	5	0
+comparator	GCF_041053155.1	Bacillus subtilis	1423	GCA_000009045.1		Complete Genome	1.0000	98.62	PRJNA1139084		level		species			5	5	0
+comparator	GCF_047120225.1	Bacillus subtilis	1423	GCA_000009045.1		Complete Genome	1.0000	98.62	PRJNA991986		level		species			5	5	0
+focal	GCA_000009205.2	Clostridium difficile	1496	GCA_000009205.2	103	Complete Genome	0.9982	98.93	PRJNA78							5	5	0
+focal	GCA_000210455.1	Clostridium difficile	1496	GCA_000210455.1	860	Complete Genome	1.0000	98.15	PRJNA42471							5	5	0
+comparator	GCF_018885085.1	Clostridioides difficile	1496	GCA_000009205.2;GCA_000210455.1		Complete Genome	0.9983	98.91	PRJNA734443	reference genome	level		species			5	5	0
+comparator	GCF_002945515.1	Clostridioides difficile	1496	GCA_000009205.2;GCA_000210455.1		Complete Genome	1.0000	98.96	PRJNA432093		level		species			5	5	0
+comparator	GCF_003313545.1	Clostridioides difficile	1496	GCA_000009205.2;GCA_000210455.1		Complete Genome	1.0000	98.96	PRJNA281716		level		species			5	5	0
+comparator	GCF_003313565.1	Clostridioides difficile	1496	GCA_000009205.2;GCA_000210455.1		Complete Genome	1.0000	98.96	PRJNA281731		level		species			5	5	0
+comparator	GCF_003313585.1	Clostridioides difficile	1496	GCA_000009205.2;GCA_000210455.1		Complete Genome	1.0000	98.96	PRJNA281732		level		species			5	5	0
+focal	GCA_000062885.1	Saccharopolyspora erythraea	1836	GCA_000062885.1	157	Complete Genome	1.0000	99.7	PRJEA18489	reference genome						5	5	0
+comparator	GCF_018141105.1	Saccharopolyspora erythraea	1836	GCA_000062885.1		Complete Genome	1.0000	100	PRJNA638749		level		species			5	5	0
+comparator	GCF_016859185.1	Saccharopolyspora erythraea	1836	GCA_000062885.1		Complete Genome	1.0000	99.5	PRJNA699044		level		species			5	5	0
+comparator	GCF_002564065.1	Saccharopolyspora erythraea	1836	GCA_000062885.1		Contig	1.0000	100	PRJNA323074		contiguity		species			5	5	0
+comparator	GCF_012277335.1	Saccharopolyspora sp.	1836	GCA_000062885.1		Complete Genome	1.0000	100	PRJNA534337		level		genus	Saccharopolyspora	7	5	5	0
+comparator	GCF_014490055.1	Saccharopolyspora spinosa	1836	GCA_000062885.1		Complete Genome	1.0000	100	PRJNA659843		level		genus	Saccharopolyspora	7	5	5	0
+focal	GCA_000203835.1	Streptomyces coelicolor	1902	GCA_000203835.1	163	Complete Genome	0.9572	98.48	PRJNA242							5	5	0
+comparator	GCF_031192905.1	Streptomyces coelicolor	1902	GCA_000203835.1		Complete Genome	1.0000	100	PRJNA987829		level		species			5	5	0
+comparator	GCF_008931305.1	Streptomyces coelicolor	1902	GCA_000203835.1		Complete Genome	1.0000	99.62	PRJNA557658		level		species			5	5	0
+comparator	GCF_021654815.1	Streptomyces coelicolor	1902	GCA_000203835.1		Complete Genome	1.0000	99.57	PRJDB12707		level		species			5	5	0
+comparator	GCF_046245115.1	Streptomyces coelicolor	1902	GCA_000203835.1		Complete Genome	1.0000	99.43	PRJNA1186139		level		species			5	5	0
+comparator	GCF_047824265.1	Streptomyces coelicolor	1902	GCA_000203835.1		Complete Genome	0.9938	100	PRJNA774980		level		species			5	5	0
+focal	GCA_009664285.1	M. hominis	2098	GCA_009664285.1	1704;1705	Chromosome	0.9999	96.9	PRJNA493181							5	5	0
+focal	GCA_009664325.1	M. hominis	2098	GCA_009664325.1	1708;1709	Chromosome	0.9999	98.99	PRJNA493181							5	5	0
+comparator	GCF_000767725.1	Metamycoplasma hominis	2098	GCA_009664285.1;GCA_009664325.1		Complete Genome	1.0000	99.94	PRJNA264054	reference genome	level		species			5	5	0
+comparator	GCF_013367955.1	Metamycoplasma hominis	2098	GCA_009664285.1;GCA_009664325.1		Complete Genome	1.0000	99.94	PRJNA429440		level		species			5	5	0
+comparator	GCF_000947915.1	Metamycoplasma hominis	2098	GCA_009664285.1;GCA_009664325.1		Complete Genome	1.0000	99.88	PRJNA277034		level		species			5	5	0
+comparator	GCF_000085865.1	Metamycoplasma hominis	2098	GCA_009664285.1;GCA_009664325.1		Complete Genome	1.0000	99.77	PRJEA53147		level		species			5	5	0
+comparator	GCF_000759375.2	Metamycoplasma hominis	2098	GCA_009664285.1;GCA_009664325.1		Complete Genome	1.0000	99.77	PRJNA258573		level		species			5	5	0
+focal	GCA_000089865.1	Mycoplasma agalactiae	2110	GCA_000089865.1	225;226;69	Complete Genome	1.0000	96.12	PRJEA16096							5	1	4
+comparator	GCF_021384945.1	Mycoplasmopsis agalactiae	2110	GCA_000089865.1		Contig	0.8355	95.91	PRJNA717738		contiguity		species			5	1	4
+focal	GCA_000195995.1	Salmonella enterica	28901	GCA_000195995.1	288	Complete Genome	0.9368	97.98	PRJNA236							5	5	0
+comparator	GCF_000006945.2	Salmonella enterica	28901	GCA_000195995.1		Complete Genome	0.9810	99.71	PRJNA241	reference genome	level		species			5	5	0
+comparator	GCF_009729915.1	Salmonella enterica	28901	GCA_000195995.1		Complete Genome	1.0000	99.71	PRJNA231221		level		species			5	5	0
+comparator	GCF_024364905.1	Salmonella enterica	28901	GCA_000195995.1		Complete Genome	1.0000	99.71	PRJNA855361		level		species			5	5	0
+comparator	GCF_026801935.1	Salmonella enterica	28901	GCA_000195995.1		Complete Genome	1.0000	99.71	PRJNA903824		level		species			5	5	0
+comparator	GCF_041866875.1	Salmonella enterica	28901	GCA_000195995.1		Complete Genome	1.0000	99.71	PRJNA1150779		level		species			5	5	0
+focal	GCA_000007905.1	Helicobacter hepaticus	32025	GCA_000007905.1	242	Complete Genome	1.0000	99.07	PRJNA185	reference genome						5	0	5
+focal	GCA_001670765.2	R.anatipestifer RCAD0133	34085	GCA_001670765.2	1846	Complete Genome	1.0000	91.85	PRJNA308364							5	5	0
+comparator	GCF_000183155.1	Riemerella anatipestifer	34085	GCA_001670765.2		Complete Genome	1.0000	98.98	PRJNA41989	reference genome	level		species			5	5	0
+comparator	GCF_000331695.1	Riemerella anatipestifer	34085	GCA_001670765.2		Complete Genome	1.0000	99.03	PRJNA183917		level		species			5	5	0
+comparator	GCF_001077795.1	Riemerella anatipestifer	34085	GCA_001670765.2		Complete Genome	1.0000	99.03	PRJNA236054		level		species			5	5	0
+comparator	GCF_019802725.1	Riemerella anatipestifer	34085	GCA_001670765.2		Complete Genome	1.0000	99.03	PRJNA660554		level		species			5	5	0
+comparator	GCF_040498315.1	Riemerella anatipestifer	34085	GCA_001670765.2		Complete Genome	1.0000	99.03	PRJNA1127274		level		species			5	5	0
+focal	GCA_000185905.1	Mesorhizobium ciceri	39645	GCA_000185905.1	1096;1101;1106	Complete Genome	0.9364	98.31	PRJNA48991							5	2	3
+focal	GCA_001618825.1	Mesorhizobium ciceri	39645	GCA_001618825.1	1728	Complete Genome	0.9066	97.49	PRJNA317272							5	2	3
+comparator	GCF_001618845.1	Mesorhizobium ciceri	39645	GCA_000185905.1;GCA_001618825.1		Complete Genome	0.9195	96.69	PRJNA317273	reference genome	level		species			5	2	3
+comparator	GCF_024371385.1	Mesorhizobium ciceri	39645	GCA_000185905.1;GCA_001618825.1		Complete Genome	0.9341	98.64	PRJNA782313		level		species			5	2	3
+focal	GCA_000376645.1	Mannheimia haemolytica	75985	GCA_000376645.1	987	Complete Genome	1.0000	98.07	PRJNA196475							5	5	0
+comparator	GCF_002285575.1	Mannheimia haemolytica	75985	GCA_000376645.1		Complete Genome	0.9988	98.41	PRJNA172854	reference genome	level		species			5	5	0
+comparator	GCF_007964685.1	Mannheimia haemolytica	75985	GCA_000376645.1		Complete Genome	1.0000	98.36	PRJNA340884		level		species			5	5	0
+comparator	GCF_030370135.1	Mannheimia haemolytica	75985	GCA_000376645.1		Complete Genome	1.0000	98.33	PRJNA960937		level		species			5	5	0
+comparator	GCF_000963635.1	Mannheimia haemolytica	75985	GCA_000376645.1		Complete Genome	1.0000	98.26	PRJNA277374		level		species			5	5	0
+comparator	GCF_002285615.1	Mannheimia haemolytica	75985	GCA_000376645.1		Complete Genome	1.0000	98.23	PRJNA172854		level		species			5	5	0
+focal	GCA_000067205.1	Bordetella petrii	94624	GCA_000067205.1	219;220;221;222	Complete Genome	1.0000	99.89	PRJNA28135	reference genome						5	1	4
+comparator	GCF_017356245.1	Bordetella petrii	94624	GCA_000067205.1		Contig	0.7680	99.8	PRJNA708297		contiguity		species			5	1	4
+focal	GCA_001038675.1	Pectobacterium carotovorum	180957	GCA_001038675.1	1088	Contig	0.2250	97.66	PRJNA72121							5	5	0
+comparator	GCF_009873295.1	Pectobacterium brasiliense	180957	GCA_001038675.1		Complete Genome	1.0000	98.32	PRJNA599934	reference genome	level		species			5	5	0
+comparator	GCF_062052476.1	Pectobacterium brasiliense	180957	GCA_001038675.1		Complete Genome	1.0000	99.48	PRJNA1423221		level		species			5	5	0
+comparator	GCF_002068115.1	Pectobacterium brasiliense	180957	GCA_001038675.1		Complete Genome	1.0000	99.43	PRJNA379343		level		species			5	5	0
+comparator	GCF_003990515.2	Pectobacterium brasiliense	180957	GCA_001038675.1		Complete Genome	1.0000	99.33	PRJNA400696		level		species			5	5	0
+comparator	GCF_016944235.1	Pectobacterium brasiliense	180957	GCA_001038675.1		Complete Genome	1.0000	99.33	PRJNA649220		level		species			5	5	0
+focal	GCA_001190925.1	Azoarcus sp.	198107	GCA_001190925.1	1077	Complete Genome	1.0000	93.35	PRJNA275310							5	2	3
+comparator	GCF_000061505.1	Azoarcus olearius	198107	GCA_001190925.1		Complete Genome	1.0000	99.07	PRJNA13217		level		genus	Azoarcus	2	5	2	3
+comparator	GCF_006496635.1	Azoarcus sp.	198107	GCA_001190925.1		Complete Genome	1.0000	95.33	PRJNA398544		level		genus	Azoarcus	2	5	2	3
+focal	GCA_000145845.2	P. syringae	251701	GCA_000145845.2	1629	Complete Genome	0.9275	99.68	PRJNA33215							5	5	0
+comparator	GCF_000007805.1	Pseudomonas syringae	251701	GCA_000145845.2		Complete Genome	0.9784	99.36	PRJNA359	reference genome	level		species			5	5	0
+comparator	GCF_900235905.1	Pseudomonas syringae	251701	GCA_000145845.2		Complete Genome	1.0000	99.68	PRJEB23287		level		species			5	5	0
+comparator	GCF_009800225.1	Pseudomonas syringae	251701	GCA_000145845.2		Complete Genome	1.0000	99.36	PRJNA595961		level		species			5	5	0
+comparator	GCF_030252405.1	Pseudomonas syringae	251701	GCA_000145845.2		Complete Genome	0.9904	99.96	PRJNA979196		level		species			5	5	0
+comparator	GCF_016599655.1	Pseudomonas syringae	251701	GCA_000145845.2		Complete Genome	0.9891	100	PRJNA687493		level		species			5	5	0
+focal	GCA_003112715.1	Shewanella halifaxensis	271098	GCA_003112715.1	1863	Contig	0.5462	99.81	PRJDB6102							5	1	4
+comparator	GCF_000019185.1	Shewanella halifaxensis	271098	GCA_003112715.1		Complete Genome	1.0000	99.84	PRJNA20241	reference genome	level		species			5	1	4
+focal	GCA_000015185.1	Shewanella putrefaciens	351745	GCA_000015185.1	39	Complete Genome	1.0000	99.94	PRJNA13902							5	5	0
+comparator	GCF_009730575.1	Shewanella putrefaciens	351745	GCA_000015185.1		Complete Genome	1.0000	99.94	PRJNA231221		level		genus	Shewanella	53	5	5	0
+comparator	GCF_000014705.1	Shewanella frigidimarina	351745	GCA_000015185.1		Complete Genome	1.0000	99.84	PRJNA13391	reference genome	level		genus	Shewanella	53	5	5	0
+comparator	GCF_000018025.1	Shewanella sediminis	351745	GCA_000015185.1		Complete Genome	1.0000	99.84	PRJNA18789	reference genome	level		genus	Shewanella	53	5	5	0
+comparator	GCF_000018285.1	Shewanella pealeana	351745	GCA_000015185.1		Complete Genome	1.0000	99.84	PRJNA17415	reference genome	level		genus	Shewanella	53	5	5	0
+comparator	GCF_000019185.1	Shewanella halifaxensis	351745	GCA_000015185.1		Complete Genome	1.0000	99.84	PRJNA20241	reference genome	level		genus	Shewanella	53	5	5	0
+focal	GCA_000012265.1	Pseudomonas fluorescens	380021	GCA_000012265.1	235	Complete Genome	1.0000	99.68	PRJNA327							5	5	0
+comparator	GCF_900560965.1	Pseudomonas protegens	380021	GCA_000012265.1		Complete Genome	1.0000	99.28	PRJEB28440	reference genome	level		species			5	5	0
+comparator	GCF_002006545.1	Pseudomonas protegens	380021	GCA_000012265.1		Complete Genome	1.0000	99.68	PRJNA301182		level		species			5	5	0
+comparator	GCF_002208745.2	Pseudomonas protegens	380021	GCA_000012265.1		Complete Genome	1.0000	99.68	PRJNA231221		level		species			5	5	0
+comparator	GCF_008330565.1	Pseudomonas protegens	380021	GCA_000012265.1		Complete Genome	1.0000	99.68	PRJNA401090		level		species			5	5	0
+comparator	GCF_009745915.1	Pseudomonas protegens	380021	GCA_000012265.1		Complete Genome	1.0000	99.68	PRJNA557545		level		species			5	5	0
+focal	GCA_900634615.1	Thiomonas sp.	554131	GCA_900634615.1	1575	Chromosome	0.1824	97.92	PRJEB29999							5	3	2
+comparator	GCF_002028405.1	Thiomonas intermedia	554131	GCA_900634615.1		Complete Genome	0.9873	95.23	PRJNA359731	reference genome	level		genus	Thiomonas	4	5	3	2
+comparator	GCF_000253115.1	Thiomonas arsenitoxydans	554131	GCA_900634615.1		Chromosome	0.9394	99.59	PRJEA50687	reference genome	level		genus	Thiomonas	4	5	3	2
+comparator	GCF_900634575.1	Thiomonas sp.	554131	GCA_900634615.1		Chromosome	0.5688	97.92	PRJEB29999		level		genus	Thiomonas	4	5	3	2
+focal	GCA_000214395.1	Delftia sp.	742013	GCA_000214395.1	438	Complete Genome	1.0000	99.8	PRJNA46303							5	4	1
+comparator	GCF_000018665.1	Delftia acidovorans	742013	GCA_000214395.1		Complete Genome	1.0000	99.28	PRJNA17413	reference genome	level		genus	Delftia	4	5	4	1
+comparator	GCF_034554595.1	Delftia tsuruhatensis	742013	GCA_000214395.1		Complete Genome	1.0000	98.79	PRJNA1018956		level		genus	Delftia	4	5	4	1
+comparator	GCF_040112715.1	Delftia sp.	742013	GCA_000214395.1		Complete Genome	1.0000	98.55	PRJNA1106928		level		genus	Delftia	4	5	4	1
+comparator	GCF_041893715.1	Delftia lacustris	742013	GCA_000214395.1		Complete Genome	1.0000	98.54	PRJNA1156037		level		genus	Delftia	4	5	4	1
+focal	GCA_001596175.2	Elizabethkingia anophelis	1117645	GCA_001596175.2	966	Complete Genome	1.0000	96.19	PRJNA315668							5	5	0
+comparator	GCF_002023665.2	Elizabethkingia anophelis	1117645	GCA_001596175.2		Complete Genome	1.0000	98.88	PRJNA301708	reference genome	level		species			5	5	0
+comparator	GCF_002310515.1	Elizabethkingia anophelis	1117645	GCA_001596175.2		Complete Genome	1.0000	98.88	PRJNA326741		level		species			5	5	0
+comparator	GCF_009810215.1	Elizabethkingia anophelis	1117645	GCA_001596175.2		Complete Genome	1.0000	97.88	PRJDB9120		level		species			5	5	0
+comparator	GCF_056135605.1	Elizabethkingia anophelis	1117645	GCA_001596175.2		Complete Genome	1.0000	97.67	PRJNA1313454		level		species			5	5	0
+comparator	GCF_028898485.1	Elizabethkingia anophelis	1117645	GCA_001596175.2		Complete Genome	1.0000	97.11	PRJNA812595		level		species			5	5	0
+focal	GCA_020024955.1	Proteus cibarius	1574161	GCA_020024955.1	1758	Complete Genome	0.9517	84.92	PRJNA723456							5	5	0
+comparator	GCF_011045835.1	Proteus terrae	1574161	GCA_020024955.1		Complete Genome	0.9578	86.78	PRJNA599040	reference genome	level	yes	species			5	5	0
+comparator	GCF_028335785.1	Proteus terrae	1574161	GCA_020024955.1		Complete Genome	1.0000	86.01	PRJNA895692		level	yes	species			5	5	0
+comparator	GCF_018223585.1	Proteus terrae	1574161	GCA_020024955.1		Complete Genome	1.0000	85.9	PRJNA724005		level	yes	species			5	5	0
+comparator	GCF_013171285.1	Proteus terrae	1574161	GCA_020024955.1		Complete Genome	1.0000	85.16	PRJNA625637		level	yes	species			5	5	0
+comparator	GCF_018286575.1	Proteus terrae	1574161	GCA_020024955.1		Complete Genome	1.0000	85.11	PRJNA724799		level	yes	species			5	5	0
+focal	GCA_002849775.1	Glaesserella sp.	2030797	GCA_002849775.1	1422	Complete Genome	0.9937	99.36	PRJNA397816							5	1	4
+comparator	GCF_009831435.1	Glaesserella parasuis	2030797	GCA_002849775.1		Complete Genome	1.0000	97.88	PRJNA432467		level		genus	Glaesserella	2	5	1	4
+focal	GCA_009761735.1	Mesorhizobium loti	2066070	GCA_009761735.1	75	Complete Genome	1.0000	99.74	PRJNA496338							5	5	0
+comparator	GCF_012913625.1	Mesorhizobium japonicum	2066070	GCA_009761735.1		Complete Genome	1.0000	99.74	PRJNA627051	reference genome	level		species			5	5	0
+comparator	GCF_012913645.1	Mesorhizobium japonicum	2066070	GCA_009761735.1		Complete Genome	1.0000	99.74	PRJNA627051		level		species			5	5	0
+comparator	GCF_000009625.1	Mesorhizobium japonicum	2066070	GCA_009761735.1		Complete Genome	0.9263	99.48	PRJNA18		level		species			5	5	0
+comparator	GCF_012972105.1	Mesorhizobium japonicum	2066070	GCA_009761735.1		Complete Genome	1.0000	99.74	PRJNA627051		level		species			5	5	0
+comparator	GCF_012972145.1	Mesorhizobium japonicum	2066070	GCA_009761735.1		Complete Genome	1.0000	99.74	PRJNA627051		level		species			5	5	0
+focal	GCA_004124235.1	Y. hibernica	2339259	GCA_004124235.1	1978	Complete Genome	0.9874	99.67	PRJNA491465	reference genome						5	1	4
+comparator	GCF_000597945.1	Yersinia hibernica	2339259	GCA_004124235.1		Complete Genome	0.9736	96.03	PRJNA233451		level		species			5	1	4
+focal	GCA_004345025.1	Rheinheimera sp.	2545632	GCA_004345025.1	1857	Complete Genome	1.0000	88.17	PRJNA525346							5	2	3
+comparator	GCF_947090785.1	Rheinheimera sp.	2545632	GCA_004345025.1		Complete Genome	1.0000	98.99	PRJEB56339		level		genus	Rheinheimera	2	5	2	3
+comparator	GCF_003990335.1	Rheinheimera mangrovi	2545632	GCA_004345025.1		Complete Genome	1.0000	97.76	PRJNA510894	reference genome	level		genus	Rheinheimera	2	5	2	3
+focal	GCA_011058315.1	Chryseobacterium sp.	2713414	GCA_011058315.1	1625	Complete Genome	1.0000	95.55	PRJNA608622							5	5	0
+comparator	GCF_001021975.1	Chryseobacterium gallinarum	2713414	GCA_011058315.1		Complete Genome	1.0000	99.64	PRJNA265816	reference genome	level		genus	Chryseobacterium	43	5	5	0
+comparator	GCF_002208925.2	Chryseobacterium indologenes	2713414	GCA_011058315.1		Complete Genome	1.0000	99.64	PRJNA231221		level		genus	Chryseobacterium	43	5	5	0
+comparator	GCF_003812705.1	Chryseobacterium arthrosphaerae	2713414	GCA_011058315.1		Complete Genome	1.0000	99.64	PRJNA231221		level		genus	Chryseobacterium	43	5	5	0
+comparator	GCF_003815715.1	Chryseobacterium sp.	2713414	GCA_011058315.1		Complete Genome	1.0000	99.64	PRJNA498534		level		genus	Chryseobacterium	43	5	5	0
+comparator	GCF_003815755.1	Chryseobacterium lactis	2713414	GCA_011058315.1		Complete Genome	1.0000	99.64	PRJNA498534		level		genus	Chryseobacterium	43	5	5	0
+focal	GCA_000017205.1	Pseudomonas aeruginosa	2994495	GCA_000017205.1	201	Complete Genome	1.0000	99.63	PRJNA16720							5	5	0
+comparator	GCF_003025345.2	Pseudomonas paraeruginosa	2994495	GCA_000017205.1		Complete Genome	0.9924	99.01	PRJNA381281	reference genome	level		species			5	5	0
+comparator	GCF_025908315.1	Pseudomonas paraeruginosa	2994495	GCA_000017205.1		Complete Genome	1.0000	98.59	PRJNA884324		level		species			5	5	0
+comparator	GCF_006971785.1	Pseudomonas paraeruginosa	2994495	GCA_000017205.1		Complete Genome	0.9724	99.63	PRJNA397126		level		species			5	5	0
+comparator	GCF_002968755.1	Pseudomonas paraeruginosa	2994495	GCA_000017205.1		Complete Genome	0.9088	99.95	PRJNA316321		level		species			5	5	0
+comparator	GCF_003073695.1	Pseudomonas paraeruginosa	2994495	GCA_000017205.1		Complete Genome	0.9088	98.7	PRJNA316321		level		species			5	5	0

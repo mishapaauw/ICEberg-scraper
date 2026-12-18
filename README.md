@@ -131,8 +131,21 @@ manifest — and takes the species reference genome first, then one genome per B
 turn. That round-robin is the main safeguard against filling every slot with near-identical
 isolates from a single outbreak study.
 
-Where a species has too few genomes, the available ones are downloaded and the shortfall is
-reported per species; for instance *Bordetella petrii* has just one other suitable genome.
+Where a species has too few genomes, the quota is topped up from the same **genus**, but only
+where that is meaningful: for an unassigned `sp.` taxon, whose species rank is a placeholder
+for an isolate that was never named, or for a genus tight enough to stay comparable
+(`--max-genus-species`, default 8 species with genomes). Broad genera are deliberately left
+short — filling *Helicobacter hepaticus* from a genus of 23 species would mostly supply
+*H. pylori*, which is too divergent to be informative. Genus-level picks take at most one
+genome per species, and are labelled `rank_used=genus` with the genus's species count, so a
+cross-species comparator is never mistaken for a conspecific one. Use `--no-genus-fallback`
+to disable this.
+
+Bear in mind what the two ranks mean: within a species, an element's absence suggests recent
+gain or loss, whereas across species it may reflect nothing more than divergence.
+
+Any remaining shortfall is downloaded as-is and reported per species with its cause, so
+"no other genomes exist" is distinguishable from "candidates failed a filter".
 
 The run writes `results/comparator_manifest.tsv`, recording for every genome its role (focal
 or comparator), species, assembly level, contiguity, CheckM completeness, BioProject,
