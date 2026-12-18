@@ -91,6 +91,52 @@ Added columns: `assembly_gca` and `assembly_gcf` (both are always reported, whic
 
 `record_length` is worth checking: comparing it with `coord_end` confirms the element really does sit inside a larger record. Lookups go through the [NCBI Datasets](https://www.ncbi.nlm.nih.gov/datasets/) API, falling back to E-utilities, which links some records that Datasets misses. A handful of entries cannot be resolved at all, usually because the accession ICEberg lists no longer exists at NCBI.
 
+## Appendix: downloading focal and comparator genomes
+
+To compare an element against close relatives, `fetch_comparator_genomes.py` downloads each
+focal genome together with a few other genomes of the same species. It needs the NCBI
+`datasets` CLI:
+
+```bash
+conda install -c conda-forge ncbi-datasets-cli
+
+# see what would be selected, without downloading anything
+python scripts/fetch_comparator_genomes.py results/ICE_experimental_all_assemblies.tsv \
+    --manifest-only --cache-dir ncbi_cache
+
+# then fetch the genome FASTA files
+python scripts/fetch_comparator_genomes.py results/ICE_experimental_all_assemblies.tsv \
+    -n 5 --cache-dir ncbi_cache --outdir genomes
+```
+
+Comparator sets are built once per **species**, not per element, since many elements share a
+host species. Elements are grouped by the `species_taxid` column, which matters because an
+assembly's own taxid is often strain-level: *P. aeruginosa* PAO1 is 208964, which by itself
+finds only 6 genomes, while its species taxid 287 finds over 1600.
+
+A candidate genome is admitted if **either** its assembly level is Complete Genome or
+Chromosome, **or** its largest contig covers at least `--min-contiguity` (default 70%) of the
+total length. The two are deliberately an or, not an and: complete genomes of multi-replicon
+species score low on contiguity — *Burkholderia cenocepacia* `GCF_001718895.1` is 39.5%,
+spread over two chromosomes — so requiring contiguity would discard genuinely complete
+assemblies. Candidates below `--min-completeness` CheckM completeness (default 95) are
+dropped, keeping those with no score.
+
+From the admitted pool, selection is deterministic — the same inputs always give the same
+manifest — and takes the species reference genome first, then one genome per BioProject in
+turn. That round-robin is the main safeguard against filling every slot with near-identical
+isolates from a single outbreak study.
+
+Where a species has too few genomes, the available ones are downloaded and the shortfall is
+reported per species; for instance *Bordetella petrii* has just one other suitable genome.
+
+The run writes `results/comparator_manifest.tsv`, recording for every genome its role (focal
+or comparator), species, assembly level, contiguity, CheckM completeness, BioProject,
+`admitted_by` (level or contiguity) and the shortfall for its species. The manifest is
+committed, while `genomes/` is git-ignored: the sequences are large, hosted by NCBI, and can
+be re-fetched from the manifest. Re-running skips genomes already on disk, so an interrupted
+download resumes.
+
 ## AI usage statement
 
 Scripts in this repository were developed with Claude Opus 5.5 and 5. The scientific ideas and decisions were made by me, and all output was verified by me as well.

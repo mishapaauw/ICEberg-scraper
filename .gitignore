@@ -2,6 +2,10 @@
 cache/
 ncbi_cache/
 
+# downloaded genome sequences: multi-GB, hosted by NCBI, and rebuildable
+# from results/comparator_manifest.tsv
+genomes/
+
 # macOS
 .DS_Store
 

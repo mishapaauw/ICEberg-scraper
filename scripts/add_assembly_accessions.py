@@ -35,7 +35,7 @@ EUTILS = "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/"
 ASSEMBLY_COLUMNS = [
     "host_accession", "assembly_gca", "assembly_gcf", "assembly_level",
     "assembly_length", "replicon_type", "replicon_name", "record_length",
-    "assembly_error",
+    "tax_id", "species_taxid", "assembly_error",
 ]
 
 
@@ -107,6 +107,23 @@ def assembly_via_elink(accession, cache_dir=None, delay=0.4):
                         record.get("assemblyaccession")) if a]
 
 
+def species_taxid(tax_id, cache_dir=None, delay=0.4):
+    """Resolve a taxid to the species it belongs to.
+
+    An assembly's own tax_id is often strain-level: PAO1 is 208964, whose species
+    is 287. Listing genomes by the strain taxid finds only that strain, so the
+    species taxid is what a comparator search needs.
+    """
+    report = api_json(f"{DATASETS}taxonomy/taxon/{tax_id}/dataset_report", cache_dir, delay)
+    reports = report.get("reports") or []
+    if not reports:
+        return ""
+    taxonomy = reports[0].get("taxonomy", {})
+    if (taxonomy.get("rank") or "").upper() == "SPECIES":
+        return taxonomy.get("tax_id", "")
+    return taxonomy.get("classification", {}).get("species", {}).get("id", "")
+
+
 def lookup_assembly(accession, cache_dir=None, delay=0.4):
     """Return the assembly columns for one host sequence accession."""
     out = dict.fromkeys(ASSEMBLY_COLUMNS, "")
@@ -142,6 +159,9 @@ def lookup_assembly(accession, cache_dir=None, delay=0.4):
             gcf.append(paired)
         out["assembly_level"] = r.get("assembly_info", {}).get("assembly_level", "")
         out["assembly_length"] = r.get("assembly_stats", {}).get("total_sequence_length", "")
+        out["tax_id"] = r.get("organism", {}).get("tax_id", "")
+        if out["tax_id"]:
+            out["species_taxid"] = species_taxid(out["tax_id"], cache_dir, delay)
 
     out["assembly_gca"] = ";".join(dict.fromkeys(gca))
     out["assembly_gcf"] = ";".join(dict.fromkeys(gcf))
